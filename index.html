@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2768d7">
+  <meta name="description" content="Pluméo, le français un peu chaque jour.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Pluméo — Le français un peu chaque jour</title>
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="#accueil" data-go="accueil" aria-label="Pluméo, accueil">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 11.5c7.5-2.2 12.8-.7 16 3.2v25c-4.1-4-9.4-5.2-16-3.1z"/><path d="M40 11.5c-7.5-2.2-12.8-.7-16 3.2v25c4.1-4 9.4-5.2 16-3.1z"/><path d="M24 15v25"/><path d="M13 18c3.5-.6 6.2.1 8 1.8M35 18c-3.5-.6-6.2.1-8 1.8" class="mark-line"/></svg>
+      <span>pluméo</span>
+    </a>
+    <div class="top-stats" aria-label="Statistiques">
+      <button class="stat-pill streak" id="streak-open" type="button" aria-label="Voir ma série"><span>🔥</span><strong id="streak-count">0</strong></button>
+      <div class="stat-pill gems"><span>✦</span><strong id="xp-count">0 XP</strong></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="screen active" id="screen-accueil" aria-labelledby="home-title">
+      <div class="welcome-row"><div><p class="eyebrow">TON ESPACE D'APPRENTISSAGE</p><h1 id="home-title">On reprend ?</h1><p class="muted welcome-copy">Quelques minutes aujourd'hui, et tu progresses déjà.</p></div><div class="welcome-art" aria-hidden="true"><span class="art-star star-a">✦</span><span class="book-emoji">📖</span><span class="art-star star-b">✧</span></div></div>
+      <section class="daily-card"><div class="daily-copy"><span class="mini-label">TON OBJECTIF DU JOUR</span><strong id="daily-progress-label">0 / 1 séance terminée</strong><span class="daily-sub">Une petite séance suffit !</span></div><div class="progress-ring" id="daily-ring"><span id="daily-percent">0%</span></div></section>
+
+      <section class="home-journey-card" aria-labelledby="home-path-title">
+        <div class="home-journey-head"><div><p class="eyebrow">TON AVENTURE EN FRANÇAIS</p><h2 id="home-path-title">Ton parcours</h2></div><span class="unit-chip" id="home-unit-chip">UNITÉ 1</span></div>
+        <div class="home-journey-body"><div class="journey-art" aria-hidden="true"><span class="journey-spark spark-one">✦</span><span class="journey-book">📚</span><span class="journey-spark spark-two">✧</span></div><div class="home-journey-copy"><strong id="home-next-title">Les bons réflexes</strong><span id="home-next-subtitle">Orthographe, grammaire et conjugaison</span><div class="mini-progress"><span id="home-path-progress"></span></div><small id="home-path-count">0 étape terminée</small></div></div>
+        <button class="journey-cta" data-go="parcours" type="button">Voir mon parcours <span>→</span></button>
+      </section>
+
+      <div class="section-heading lower-heading"><div><p class="eyebrow">POUR AUJOURD'HUI</p><h2>Une petite pause utile</h2></div></div>
+      <button class="daily-prompt" id="home-challenge" type="button"><span class="prompt-icon">🎯</span><span><strong>Le défi du jour</strong><small>5 questions mélangées · environ 3 min</small></span><span class="prompt-arrow">›</span></button>
+    </section>
+
+    <section class="screen" id="screen-parcours" aria-labelledby="path-title">
+      <div class="path-heading"><p class="eyebrow">TON CHEMIN D'APPRENTISSAGE</p><h1 id="path-title">Chaque mot compte !</h1><p class="muted screen-intro">Avance étape après étape, gagne des étoiles et découvre de nouvelles notions.</p></div>
+      <div class="path-overview"><div class="path-overview-icon">🧭</div><div class="path-overview-copy"><span class="mini-label">TA PROGRESSION</span><strong id="path-progress-title">Ton aventure commence</strong><span id="path-progress-sub">0 étape terminée sur 8</span></div><div class="path-overview-number" id="path-progress-percent">0%</div></div>
+      <div id="journey"></div>
+      <div class="coming-soon"><span class="coming-icon">🌟</span><div><strong>La suite de l'aventure arrive !</strong><p>D'autres mondes viendront enrichir ton parcours au fil de tes progrès.</p></div></div>
+    </section>
+
+    <section class="screen" id="screen-defis" aria-labelledby="challenges-title">
+      <p class="eyebrow">UN PEU DE PRATIQUE, CHAQUE JOUR</p><h1 id="challenges-title">Les défis 🎯</h1><p class="muted screen-intro">Des formats courts pour réveiller tes réflexes et mélanger les notions.</p>
+      <div class="challenge-feature"><div class="feature-top"><span class="feature-kicker">LE RENDEZ-VOUS DU JOUR</span><span class="feature-time">3 min</span></div><h2>Le défi mélangé</h2><p>Un peu d'orthographe, de grammaire et de conjugaison dans une même série.</p><button class="feature-button" id="daily-challenge" type="button">C'est parti ! <span>→</span></button><div class="feature-decoration">✦</div></div>
+      <h2 class="subsection-title">À essayer aussi</h2>
+      <button class="challenge-row" id="challenge-orthographe" type="button"><span class="challenge-symbol blue-symbol">Aa</span><span><strong>Le radar à fautes</strong><small>Repère la phrase correctement écrite · 5 questions</small></span><span class="row-arrow">›</span></button>
+      <button class="challenge-row" id="challenge-grammar" type="button"><span class="challenge-symbol green-symbol">✎</span><span><strong>La phrase mystère</strong><small>Grammaire et nature des mots · 5 questions</small></span><span class="row-arrow">›</span></button>
+      <button class="challenge-row" id="challenge-verbs" type="button"><span class="challenge-symbol purple-symbol">↗</span><span><strong>Le sprint des verbes</strong><small>Conjugaison et terminaisons · 5 questions</small></span><span class="row-arrow">›</span></button>
+      <div class="tip-card"><span class="tip-icon">💡</span><div><strong>Le conseil Pluméo</strong><p id="daily-tip"></p></div></div>
+    </section>
+
+    <section class="screen" id="screen-profil" aria-labelledby="profile-title">
+      <p class="eyebrow">TON PETIT COIN À TOI</p><h1 id="profile-title">Tes progrès</h1>
+      <div class="profile-banner"><div class="profile-avatar">✦</div><div><strong>Apprenti Pluméo</strong><p>Chaque entraînement compte.</p><span class="rank-label" id="profile-rank">Explorateur des mots</span></div></div>
+      <div class="stats-grid"><div class="profile-stat"><span class="stat-emoji">✦</span><strong id="profile-xp">0</strong><span>XP gagnés</span></div><div class="profile-stat"><span class="stat-emoji">📚</span><strong id="profile-lessons">0</strong><span>Séries terminées</span></div><div class="profile-stat"><span class="stat-emoji">🔥</span><strong id="profile-streak">0</strong><span>Jours de série</span></div></div>
+      <div class="profile-section"><div class="section-heading"><h2>Où tu en es</h2><span class="muted tiny">Tes réponses</span></div><div id="skill-stats" class="skill-stats"></div></div>
+      <div class="profile-section achievements-section"><div class="section-heading"><h2>Tes petites victoires</h2></div><div id="achievements" class="achievement-list"></div></div>
+      <button class="reset-button" id="reset-progress" type="button">Réinitialiser ma progression</button>
+    </section>
+
+    <section class="screen" id="screen-flammes" aria-labelledby="streak-title">
+      <button class="back-link" data-go="accueil" type="button">← Retour</button><div class="streak-hero"><div class="streak-big-flame">🔥</div><p class="eyebrow">TA RÉGULARITÉ</p><h1 id="streak-title"><span id="streak-page-count">0</span> jours de suite</h1><p class="muted">Une petite séance chaque jour, et ta flamme continue de briller.</p></div>
+      <div class="calendar-card"><div class="calendar-heading"><strong>Cette semaine</strong><span id="calendar-month"></span></div><div class="week-calendar" id="week-calendar"></div></div>
+      <div class="streak-note"><span>✨</span><p>Ta série augmente quand tu termines au moins une séance dans la journée. Plusieurs séances le même jour ne comptent que pour une seule flamme.</p></div>
+    </section>
+
+    <section class="screen" id="screen-lesson" aria-labelledby="lesson-title">
+      <div class="lesson-top"><button class="back-button" id="exit-lesson" aria-label="Quitter la séance" type="button">‹</button><div class="lesson-progress"><div id="lesson-progress-bar"></div></div><span class="question-counter" id="question-counter">1/6</span></div>
+      <div class="lesson-content"><p class="eyebrow" id="lesson-category">ORTHOGRAPHE · PARCOURS</p><h1 id="lesson-title">Choisis la bonne réponse</h1><p class="muted" id="lesson-instruction">Lis la phrase et réponds.</p><div class="question-card"><span class="question-type" id="question-type">À TOI DE JOUER</span><p class="question-text" id="question-text"></p><div class="answer-list" id="answer-list"></div><div class="text-answer-wrap" id="text-answer-wrap" hidden><input id="text-answer" type="text" autocomplete="off" placeholder="Écris ta réponse…"></div></div><div class="feedback" id="feedback" aria-live="polite" hidden><strong id="feedback-title"></strong><p id="feedback-text"></p></div></div>
+      <div class="lesson-footer"><button class="primary-button" id="check-answer" disabled type="button">Vérifier</button><button class="primary-button" id="next-question" hidden type="button">Continuer</button></div>
+    </section>
+
+    <section class="screen" id="screen-result" aria-labelledby="result-title"><div class="result-confetti">✦　✧　✦</div><div class="result-icon">🎉</div><p class="eyebrow">SÉANCE TERMINÉE</p><h1 id="result-title">Bravo !</h1><p class="muted" id="result-message">Tu as terminé ta séance.</p><div class="result-score"><strong id="result-xp">+20 XP</strong><span id="result-correct">5 bonnes réponses sur 5</span></div><div class="result-extra" id="result-extra"></div><div class="flame-earned" id="flame-earned" hidden>🔥 Ta flamme du jour est allumée !</div><button class="primary-button" id="result-home" type="button">Retour à l'accueil</button><button class="secondary-button" id="retry-lesson" type="button">Recommencer</button></section>
+  </main>
+
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Navigation principale"><button class="nav-item active" data-nav="accueil" type="button"><span class="nav-icon">⌂</span><span>Accueil</span></button><button class="nav-item" data-nav="parcours" type="button"><span class="nav-icon">✧</span><span>Parcours</span></button><button class="nav-item" data-nav="defis" type="button"><span class="nav-icon">🎯</span><span>Défis</span></button><button class="nav-item" data-nav="profil" type="button"><span class="nav-icon">◉</span><span>Profil</span></button></nav>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

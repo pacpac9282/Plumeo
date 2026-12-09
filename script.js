@@ -1,0 +1,146 @@
+'use strict';
+
+const lessons = [
+  {id:'bases',title:'Les bons réflexes',unit:1,subtitle:'Un mélange pour bien démarrer',icon:'✦',questions:[
+    {type:'Orthographe',q:'Je vais ___ un livre à la bibliothèque.',a:['emprunter','emprunté','emprunte'],correct:0,why:'Après « vais », on utilise l’infinitif : je vais emprunter.'},
+    {type:'Grammaire',q:'Dans « Les petits oiseaux chantent », quel est le sujet ?',a:['Les petits oiseaux','chantent','petits'],correct:0,why:'Le sujet indique qui fait l’action : ce sont « les petits oiseaux ».'},
+    {type:'Orthographe',q:'Quelle phrase est correctement écrite ?',a:['Les enfant jouent.','Les enfants jouent.','Les enfants joues.'],correct:1,why:'« Enfants » prend un s au pluriel et « jouent » s’accorde avec le sujet.'},
+    {type:'Conjugaison',q:'Hier, nous ___ au parc.',a:['allons','irons','sommes allés'],correct:2,why:'« Hier » situe l’action dans le passé : « nous sommes allés ».'},
+    {type:'Orthographe',q:'Complète : « Elle ___ un joli cahier. »',a:['à','a'],correct:1,why:'On peut remplacer « a » par « avait » : elle avait un joli cahier.'},
+    {type:'Grammaire',q:'Dans « Le chien aboie », quel est le verbe ?',a:['Le','chien','aboie'],correct:2,why:'« Aboie » exprime l’action : c’est le verbe conjugué.'}
+  ]},
+  {id:'homophones',title:'Les mots qui se ressemblent',unit:1,subtitle:'A/à, son/sont, et/est',icon:'Aa',questions:[
+    {type:'Orthographe',q:'Il ___ parti avant la fin.',a:['est','et'],correct:0,why:'On peut remplacer « est » par « était » : il était parti.'},
+    {type:'Orthographe',q:'Elle range ___ sac.',a:['son','sont'],correct:0,why:'« Son » accompagne un nom : son sac, son cahier.'},
+    {type:'Grammaire',q:'Dans « Paul et Léa arrivent », quel mot relie les deux prénoms ?',a:['Paul','et','arrivent'],correct:1,why:'« Et » est une conjonction de coordination : il relie deux éléments.'},
+    {type:'Conjugaison',q:'Complète : « Tu ___ raison. »',a:['à','as','a'],correct:1,why:'Avec « tu », le verbe avoir au présent s’écrit « as ».'},
+    {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Ils sont en avance.','Ils son en avance.','Ils sonts en avance.'],correct:0,why:'« Sont » est le verbe être au présent, à la troisième personne du pluriel.'},
+    {type:'Orthographe',q:'Je vais ___ la piscine.',a:['a','à'],correct:1,why:'Ici, « à » est une préposition. On ne peut pas le remplacer par « avait ».'}
+  ]},
+  {id:'accords',title:'Les accords essentiels',unit:1,subtitle:'Le féminin, le pluriel et les adjectifs',icon:'✿',questions:[
+    {type:'Orthographe',q:'Les fleurs sont ___ .',a:['joli','jolies','jolis'],correct:1,why:'« Fleurs » est féminin pluriel : l’adjectif s’accorde au féminin pluriel.'},
+    {type:'Grammaire',q:'Dans « une grande maison », quel est le nom ?',a:['une','grande','maison'],correct:2,why:'« Maison » désigne une chose : c’est le nom. « Grande » est l’adjectif.'},
+    {type:'Orthographe',q:'Quel est le pluriel de « un journal » ?',a:['des journals','des journaux','des journales'],correct:1,why:'La plupart des noms en -al font leur pluriel en -aux : un journal, des journaux.'},
+    {type:'Conjugaison',q:'Les élèves ___ leur leçon.',a:['apprend','apprennent','apprends'],correct:1,why:'Le sujet « les élèves » est à la troisième personne du pluriel : ils apprennent.'},
+    {type:'Orthographe',q:'Choisis la bonne phrase.',a:['Des robes bleu.','Des robe bleues.','Des robes bleues.'],correct:2,why:'« Robes » est féminin pluriel : le nom et l’adjectif prennent la marque du pluriel.'},
+    {type:'Grammaire',q:'Dans « Le petit chat dort », quel mot est l’adjectif ?',a:['chat','petit','dort'],correct:1,why:'« Petit » précise le nom « chat » : c’est un adjectif qualificatif.'}
+  ]},
+  {id:'verbes',title:'Les verbes au quotidien',unit:1,subtitle:'Infinitif, présent et passé',icon:'↗',questions:[
+    {type:'Conjugaison',q:'Demain, je ___ mes grands-parents.',a:['visite','visiterai','visitais'],correct:1,why:'« Demain » indique le futur : « je visiterai ».'},
+    {type:'Grammaire',q:'Quel est l’infinitif du verbe « nous faisons » ?',a:['faire','faisons','fait'],correct:0,why:'L’infinitif est la forme du verbe non conjuguée : faire.'},
+    {type:'Conjugaison',q:'Vous ___ très bien cette règle.',a:['comprenez','comprend','comprends'],correct:0,why:'Avec « vous », le verbe comprendre au présent s’écrit « comprenez ».'},
+    {type:'Orthographe',q:'J’ai ___ mon sac près de la porte.',a:['posé','poser','posez'],correct:0,why:'Après l’auxiliaire « ai », on utilise ici le participe passé : posé.'},
+    {type:'Conjugaison',q:'Quand j’étais petit, je ___ souvent ici.',a:['jouerai','joue','jouais'],correct:2,why:'L’imparfait exprime ici une habitude passée : je jouais.'},
+    {type:'Grammaire',q:'Dans « Nous lisons un roman », quel est le verbe ?',a:['Nous','lisons','roman'],correct:1,why:'« Lisons » exprime l’action : c’est le verbe conjugué.'}
+  ]},
+  {id:'terminaisons',title:'Les terminaisons en action',unit:2,subtitle:'Choisir entre infinitif et participe passé',icon:'✍️',questions:[
+    {type:'Orthographe',q:'Elle préfère ___ tôt.',a:['rentrer','rentré','rentrait'],correct:0,why:'Après « préfère », on utilise l’infinitif : rentrer.'},
+    {type:'Orthographe',q:'J’ai ___ mon exercice.',a:['terminer','terminé','terminez'],correct:1,why:'Après « ai », on utilise le participe passé : terminé.'},
+    {type:'Grammaire',q:'Dans « Nous voulons partir », quel mot est à l’infinitif ?',a:['Nous','voulons','partir'],correct:2,why:'« Partir » est à l’infinitif : il n’est pas conjugué.'},
+    {type:'Orthographe',q:'Ils ont ___ la porte.',a:['fermer','fermé','fermez'],correct:1,why:'Avec l’auxiliaire « ont », on emploie le participe passé : fermé.'},
+    {type:'Conjugaison',q:'Tu dois ___ tes affaires.',a:['préparé','préparer','prépares'],correct:1,why:'Après « dois », le verbe suivant est à l’infinitif : préparer.'},
+    {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Elle a oublier.','Elle à oublié.','Elle a oublié.'],correct:2,why:'« A » est le verbe avoir et « oublié » est le participe passé.'}
+  ]},
+  {id:'phrase',title:'La phrase bien construite',unit:2,subtitle:'Sujet, verbe et compléments',icon:'💬',questions:[
+    {type:'Grammaire',q:'Dans « Demain, les élèves visiteront le musée », quel est le sujet ?',a:['Demain','les élèves','le musée'],correct:1,why:'Ce sont « les élèves » qui réalisent l’action de visiter.'},
+    {type:'Grammaire',q:'Dans « Léa mange une pomme », quel est le COD ?',a:['Léa','mange','une pomme'],correct:2,why:'Léa mange quoi ? Une pomme : c’est le complément d’objet direct.'},
+    {type:'Orthographe',q:'Quelle phrase est correctement ponctuée ?',a:['Bonjour comment vas-tu ?','Bonjour, comment vas-tu ?','Bonjour comment, vas-tu ?'],correct:1,why:'La virgule marque une petite pause après « Bonjour ».'},
+    {type:'Conjugaison',q:'Les enfants ___ dans la cour.',a:['joue','jouent','joues'],correct:1,why:'Le sujet « les enfants » est pluriel : ils jouent.'},
+    {type:'Grammaire',q:'Dans « une très jolie fleur », quel mot est un adverbe ?',a:['très','jolie','fleur'],correct:0,why:'« Très » modifie l’adjectif « jolie » : c’est un adverbe.'},
+    {type:'Orthographe',q:'Choisis la bonne phrase.',a:['Les élèves écoute.','Les élèves écoutent.','Les élèves écoutes.'],correct:1,why:'Le verbe s’accorde avec le sujet pluriel : les élèves écoutent.'}
+  ]},
+  {id:'temps',title:'Voyager dans les temps',unit:2,subtitle:'Présent, futur et imparfait',icon:'⏳',questions:[
+    {type:'Conjugaison',q:'Hier, elle ___ un gâteau.',a:['prépare','préparera','préparait'],correct:2,why:'« Hier » et le contexte d’une action passée peuvent appeler l’imparfait : préparait.'},
+    {type:'Conjugaison',q:'Demain, vous ___ le train.',a:['prendrez','prenez','preniez'],correct:0,why:'« Demain » indique le futur : vous prendrez.'},
+    {type:'Orthographe',q:'Quelle forme est correcte ?',a:['Ils finissent leur travail.','Ils finisses leur travail.','Ils finissentent leur travail.'],correct:0,why:'Au présent, « ils » prend la terminaison -issent pour finir.'},
+    {type:'Grammaire',q:'Quel mot indique le futur dans cette phrase : « Bientôt, nous partirons » ?',a:['nous','bientôt','partirons'],correct:1,why:'« Bientôt » est un indicateur temporel qui annonce une action à venir.'},
+    {type:'Conjugaison',q:'Quand nous étions petits, nous ___ souvent ici.',a:['venons','viendrons','venions'],correct:2,why:'L’imparfait exprime une habitude dans le passé : nous venions.'},
+    {type:'Orthographe',q:'Complète : « Vous avez ___ la réponse. »',a:['trouver','trouvé','trouvez'],correct:1,why:'Après « avez », le participe passé est « trouvé ».'}
+  ]},
+  {id:'melange',title:'Le grand mélange',unit:2,subtitle:'Toutes les notions réunies',icon:'🏅',questions:[
+    {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Leurs amis arrivent.','Leur amis arrivent.','Leurs amis arrive.'],correct:0,why:'« Leurs » s’accorde avec le nom pluriel « amis », et « arrivent » avec le sujet pluriel.'},
+    {type:'Grammaire',q:'Dans « Il parle doucement », quel mot est l’adverbe ?',a:['Il','parle','doucement'],correct:2,why:'« Doucement » précise la manière dont il parle.'},
+    {type:'Conjugaison',q:'Nous ___ bientôt la réponse.',a:['connaîtrons','connaissions','connaît'],correct:0,why:'« Bientôt » annonce le futur : nous connaîtrons.'},
+    {type:'Orthographe',q:'Complète : « Elle ___ partie tôt. »',a:['est','et','ait'],correct:0,why:'« Est » est l’auxiliaire être : elle est partie.'},
+    {type:'Grammaire',q:'Dans « Les enfants jouent dehors », quel est le complément de lieu ?',a:['Les enfants','jouent','dehors'],correct:2,why:'« Dehors » indique où se déroule l’action.'},
+    {type:'Conjugaison',q:'Si j’avais le temps, je ___ davantage.',a:['lis','lirais','lirai'],correct:1,why:'Après « si j’avais », la conséquence s’exprime ici au conditionnel : je lirais.'}
+  ]}
+];
+
+const challengeSets = {
+  daily:{title:'Le défi mélangé',subtitle:'Orthographe · grammaire · conjugaison',questions:[lessons[0].questions[0],lessons[2].questions[1],lessons[3].questions[4],lessons[5].questions[4],lessons[7].questions[3]]},
+  radar:{title:'Le radar à fautes',subtitle:'Trouve la phrase correctement écrite',questions:[lessons[0].questions[2],lessons[1].questions[4],lessons[2].questions[4],lessons[4].questions[5],lessons[7].questions[0]]},
+  grammar:{title:'La phrase mystère',subtitle:'Grammaire et nature des mots',questions:[lessons[0].questions[1],lessons[2].questions[1],lessons[5].questions[1],lessons[6].questions[3],lessons[7].questions[4]]},
+  verbs:{title:'Le sprint des verbes',subtitle:'Conjugaison et terminaisons',questions:[lessons[0].questions[3],lessons[3].questions[0],lessons[4].questions[4],lessons[6].questions[1],lessons[7].questions[5]]}
+};
+const tips = [
+  'Pour choisir entre « a » et « à », essaie de remplacer « a » par « avait ». Si la phrase fonctionne, c’est le verbe avoir.',
+  'Pour trouver le sujet, demande-toi « qui est-ce qui ? » ou « qu’est-ce qui ? » avant le verbe.',
+  'Un adjectif donne une précision sur un nom. Il s’accorde généralement avec ce nom.',
+  'Après « vais », « veux » ou « peux », le verbe qui suit est généralement à l’infinitif.',
+  'Pour repérer un COD, pose la question « qui ? » ou « quoi ? » après le verbe, sans préposition.'
+];
+const STORAGE_KEY='plumeo-progress-v3';
+const V2_KEY='plumeo-progress-v2';
+const V1_KEY='plumeo-progress-v1';
+const $ = selector => document.querySelector(selector);
+let state = loadState();
+let currentSet=null,currentId=null,questionIndex=0,selectedAnswer=null,correctCount=0,answered=false,sessionSource='accueil',earnedFlame=false;
+
+function freshState(){return {xp:0,completed:[],streak:0,lastDay:null,activeDays:[],totalAnswered:0,totalCorrect:0,byCategory:{Orthographe:{a:0,c:0},Grammaire:{a:0,c:0},Conjugaison:{a:0,c:0}},sessions:0,unlocked:1};}
+function loadState(){
+  try{
+    const v3=localStorage.getItem(STORAGE_KEY); if(v3){const parsed=JSON.parse(v3);return normalizeState(parsed);}
+    const v2=JSON.parse(localStorage.getItem(V2_KEY)||'null');
+    if(v2){const migrated=normalizeState(v2);migrated.activeDays=Array.isArray(v2.activeDays)?v2.activeDays:[];localStorage.setItem(STORAGE_KEY,JSON.stringify(migrated));return migrated;}
+    const v1=JSON.parse(localStorage.getItem(V1_KEY)||'null');
+    if(v1){const migrated=freshState();migrated.xp=Number(v1.xp)||0;migrated.streak=Number(v1.streak)||0;migrated.lastDay=v1.lastDay||null;if((v1.completed||[]).includes('er-e')){migrated.completed=['bases'];migrated.unlocked=2;migrated.sessions=1;}localStorage.setItem(STORAGE_KEY,JSON.stringify(migrated));return migrated;}
+  }catch(error){console.warn('Progression locale illisible, démarrage avec une progression neuve.',error);}
+  return freshState();
+}
+function normalizeState(saved){const base=freshState();const result={...base,...saved};result.xp=Math.max(0,Number(result.xp)||0);result.sessions=Math.max(0,Number(result.sessions)||0);result.streak=Math.max(0,Number(result.streak)||0);result.completed=Array.isArray(result.completed)?result.completed.filter(id=>lessons.some(l=>l.id===id)):[];result.unlocked=Math.min(lessons.length,Math.max(1,Number(result.unlocked)||1,result.completed.length+1));result.activeDays=Array.isArray(result.activeDays)?result.activeDays:[];if(result.lastDay&&!result.activeDays.includes(result.lastDay))result.activeDays.push(result.lastDay);result.totalAnswered=Math.max(0,Number(result.totalAnswered)||0);result.totalCorrect=Math.max(0,Number(result.totalCorrect)||0);result.byCategory={...base.byCategory,...(result.byCategory||{})};for(const key of Object.keys(base.byCategory)){result.byCategory[key]={a:Number(result.byCategory[key]?.a)||0,c:Number(result.byCategory[key]?.c)||0};}return result;}
+function saveState(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(error){console.warn('Impossible de sauvegarder la progression.',error);}updateStats();}
+function todayKey(date=new Date()){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;}
+function updateStreak(){const today=todayKey();if(state.lastDay===today)return false;const yesterdayDate=new Date();yesterdayDate.setDate(yesterdayDate.getDate()-1);const yesterday=todayKey(yesterdayDate);state.streak=state.lastDay===yesterday?state.streak+1:1;state.lastDay=today;if(!state.activeDays.includes(today))state.activeDays.push(today);state.activeDays=state.activeDays.slice(-60);return true;}
+function updateStats(){
+  $('#xp-count').textContent=`${state.xp} XP`;$('#streak-count').textContent=state.streak;$('#profile-xp').textContent=state.xp;$('#profile-lessons').textContent=state.sessions;$('#profile-streak').textContent=state.streak;
+  const rank=state.xp>=600?'Plume experte':state.xp>=300?'Plume confirmée':state.xp>=120?'Passionné des mots':'Explorateur des mots';$('#profile-rank').textContent=rank;
+  const doneToday=state.lastDay===todayKey();$('#daily-progress-label').textContent=doneToday?'1 / 1 séance terminée':'0 / 1 séance terminée';$('#daily-percent').textContent=doneToday?'100%':'0%';$('#daily-ring').style.background=`conic-gradient(#fff ${doneToday?360:0}deg,rgba(255,255,255,.24) 0deg)`;
+  const cats=Object.entries(state.byCategory);$('#skill-stats').innerHTML=cats.map(([name,v])=>{const pct=v.a?Math.round(v.c/v.a*100):0;return `<div class="skill-row"><div class="skill-label"><strong>${name}</strong><span>${v.a?`${pct}% de réussite`:'À découvrir'}</span></div><div class="skill-track"><span style="width:${pct}%"></span></div></div>`;}).join('');
+  const achievements=[['🌱','Premier pas','Terminer une première séance',state.sessions>=1],['✨','10 bonnes réponses','Réussir 10 questions',state.totalCorrect>=10],['📚','Curieux des mots','Terminer 3 séries',state.sessions>=3],['🔥','Régularité','Revenir deux jours de suite',state.streak>=2],['🏅','Explorateur','Débloquer 5 étapes',state.unlocked>=5],['💙','Persévérant','Répondre à 50 questions',state.totalAnswered>=50]];
+  $('#achievements').innerHTML=achievements.map(a=>`<div class="achievement ${a[3]?'earned':''}"><span>${a[0]}</span><div><strong>${a[1]}</strong><small>${a[2]}</small></div><b>${a[3]?'✓':'·'}</b></div>`).join('');
+  renderHomePath();renderPathOverview();
+}
+function renderHomePath(){const idx=Math.min(state.completed.length,lessons.length-1);const lesson=lessons[idx];$('#home-unit-chip').textContent=`UNITÉ ${lesson.unit}`;$('#home-next-title').textContent=lesson.title;$('#home-next-subtitle').textContent=lesson.subtitle;$('#home-path-progress').style.width=`${Math.round(state.completed.length/lessons.length*100)}%`;$('#home-path-count').textContent=`${state.completed.length} étape${state.completed.length>1?'s':''} terminée${state.completed.length>1?'s':''} sur ${lessons.length}`;}
+function renderPathOverview(){const count=state.completed.length,pct=Math.round(count/lessons.length*100);$('#path-progress-title').textContent=count===0?'Ton aventure commence':count===lessons.length?'Parcours terminé !':'Tu avances super bien !';$('#path-progress-sub').textContent=`${count} étape${count>1?'s':''} terminée${count>1?'s':''} sur ${lessons.length}`;$('#path-progress-percent').textContent=`${pct}%`;}
+function renderJourney(){const el=$('#journey');const unitNames={1:{title:'Les fondations du français',badge:'🌿 Unité 1',kicker:'MONDE 1'},2:{title:'Prendre confiance',badge:'✨ Unité 2',kicker:'MONDE 2'}};el.innerHTML=[1,2].map(unit=>{const items=lessons.map((lesson,index)=>({...lesson,index})).filter(lesson=>lesson.unit===unit);if(!items.length)return '';const info=unitNames[unit];const nodes=items.map(lesson=>{const done=state.completed.includes(lesson.id);const unlocked=lesson.index<state.unlocked;const current=!done&&unlocked;const cls=done?'done':unlocked?'available':'locked';const action=done?'Rejouer pour gagner en assurance':current?'Continuer cette étape':'Termine les étapes précédentes';return `<button class="journey-stop ${cls} ${current?'current':''}" data-lesson="${lesson.id}" ${unlocked?'':'disabled'} type="button"><span class="stop-node">${done?'✓':unlocked?lesson.icon:'🔒'}</span><span class="stop-copy"><strong>${lesson.index+1}. ${lesson.title}</strong><small>${lesson.subtitle}</small><em>${action}</em>${done?'<span class="stop-stars">★ ★ ★</span>':''}</span></button>`;}).join('');return `<section class="unit-block"><div class="unit-title-row"><div><span class="unit-kicker">${info.kicker}</span><h2>${info.title}</h2></div><span class="unit-badge">${info.badge}</span></div><div class="journey-map">${nodes}</div></section>`;}).join('');el.querySelectorAll('[data-lesson]').forEach(button=>button.addEventListener('click',()=>startLesson(button.dataset.lesson)));renderPathOverview();}
+function renderAll(){renderJourney();renderHomePath();updateStats();}
+function showScreen(name){const valid=['accueil','parcours','defis','profil','flammes','lesson','result'];if(!valid.includes(name))name='accueil';document.querySelectorAll('.screen').forEach(screen=>screen.classList.toggle('active',screen.id===`screen-${name}`));$('#bottom-nav').style.display=['lesson','result','flammes'].includes(name)?'none':'flex';document.querySelectorAll('.nav-item').forEach(button=>button.classList.toggle('active',button.dataset.nav===name));window.scrollTo({top:0,behavior:'smooth'});}
+function startLesson(id){const lesson=lessons.find(item=>item.id===id);if(!lesson)return;const index=lessons.indexOf(lesson);if(index>=state.unlocked){toast('Termine les étapes précédentes pour débloquer celle-ci.');return;}currentId=id;currentSet={title:lesson.title,subtitle:lesson.subtitle,questions:lesson.questions};sessionSource='parcours';beginSession();}
+function startChallenge(id){if(!challengeSets[id])return;currentId=`challenge-${id}`;currentSet=challengeSets[id];sessionSource='defis';beginSession();}
+function beginSession(){questionIndex=0;correctCount=0;answered=false;selectedAnswer=null;earnedFlame=false;showScreen('lesson');renderQuestion();}
+function renderQuestion(){const q=currentSet.questions[questionIndex];selectedAnswer=null;answered=false;$('#lesson-category').textContent=q.type.toUpperCase()+' · '+(currentId.startsWith('challenge')?'DÉFI':'PARCOURS');$('#lesson-title').textContent=currentSet.title;$('#lesson-instruction').textContent=currentSet.subtitle||'Lis la question et choisis ta réponse.';$('#question-type').textContent=q.type.toUpperCase();$('#question-text').textContent=q.q;$('#question-counter').textContent=`${questionIndex+1}/${currentSet.questions.length}`;$('#lesson-progress-bar').style.width=`${questionIndex/currentSet.questions.length*100}%`;
+  $('#answer-list').innerHTML=q.a.map((answer,index)=>`<button class="answer-option" data-answer="${index}" type="button">${answer}</button>`).join('');$('#answer-list').querySelectorAll('[data-answer]').forEach(button=>button.addEventListener('click',()=>{if(answered)return;selectedAnswer=Number(button.dataset.answer);$('#answer-list').querySelectorAll('.answer-option').forEach(option=>option.classList.toggle('selected',option===button));$('#check-answer').disabled=false;}));$('#feedback').hidden=true;$('#check-answer').hidden=false;$('#check-answer').disabled=true;$('#next-question').hidden=true;}
+function checkAnswer(){if(selectedAnswer===null||answered)return;answered=true;const q=currentSet.questions[questionIndex],ok=selectedAnswer===q.correct;if(ok)correctCount++;state.totalAnswered++;state.byCategory[q.type].a++;if(ok){state.totalCorrect++;state.byCategory[q.type].c++;}$('#answer-list').querySelectorAll('.answer-option').forEach((button,index)=>{button.disabled=true;if(index===q.correct)button.classList.add('correct');else if(index===selectedAnswer)button.classList.add('wrong');});$('#feedback').hidden=false;$('#feedback').classList.toggle('wrong-feedback',!ok);$('#feedback-title').textContent=ok?'Bien joué !':'Pas tout à fait…';$('#feedback-text').textContent=q.why;$('#check-answer').hidden=true;$('#next-question').hidden=false;$('#next-question').textContent=questionIndex===currentSet.questions.length-1?'Voir mon résultat':'Continuer';saveState();}
+function nextQuestion(){if(questionIndex<currentSet.questions.length-1){questionIndex++;renderQuestion();}else finishSession();}
+function finishSession(){const total=currentSet.questions.length;const first=currentId&&!currentId.startsWith('challenge')&&!state.completed.includes(currentId);const earned=correctCount*3+(first?8:0)+2;state.xp+=earned;state.sessions++;if(first){state.completed.push(currentId);state.unlocked=Math.min(lessons.length,Math.max(state.unlocked,lessons.findIndex(item=>item.id===currentId)+2));}earnedFlame=updateStreak();saveState();renderAll();$('#result-xp').textContent=`+${earned} XP`;
+  $('#result-correct').textContent=`${correctCount} bonne${correctCount>1?'s':''} réponse${correctCount>1?'s':''} sur ${total}`;
+  $('#result-message').textContent=correctCount===total?'Incroyable ! Tu as fait un sans-faute.':correctCount>=Math.ceil(total*.65)?'Bravo, tu avances et tu consolides tes connaissances !':'Chaque erreur t’apprend quelque chose. Tu peux refaire cette série quand tu veux.';
+  $('#result-extra').textContent=`Tu as maintenant ${state.xp} XP et ${state.totalCorrect} bonnes réponses au total.`;$('#flame-earned').hidden=!earnedFlame;$('#lesson-progress-bar').style.width='100%';showScreen('result');}
+function renderCalendar(){const today=new Date();const day=today.getDay();const mondayOffset=(day+6)%7;const monday=new Date(today);monday.setDate(today.getDate()-mondayOffset);const names=['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'];$('#calendar-month').textContent=today.toLocaleDateString('fr-FR',{month:'long',year:'numeric'});$('#week-calendar').innerHTML=names.map((name,index)=>{const date=new Date(monday);date.setDate(monday.getDate()+index);const key=todayKey(date);const done=state.activeDays.includes(key);const isToday=key===todayKey();return `<div class="day-cell ${done?'done':''} ${isToday?'today':''}"><small>${name}</small><span class="day-flame">${done?'🔥':date.getDate()}</span></div>`;}).join('');$('#streak-page-count').textContent=state.streak;}
+function showFlames(){renderCalendar();showScreen('flammes');}
+function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2300);}
+function bindEvents(){
+  document.querySelectorAll('[data-nav]').forEach(button=>button.addEventListener('click',()=>showScreen(button.dataset.nav)));
+  document.querySelectorAll('[data-go]').forEach(button=>button.addEventListener('click',event=>{event.preventDefault();showScreen(button.dataset.go);}));
+  $('#streak-open').addEventListener('click',showFlames);
+  $('#check-answer').addEventListener('click',checkAnswer);$('#next-question').addEventListener('click',nextQuestion);
+  $('#exit-lesson').addEventListener('click',()=>showScreen(sessionSource));
+  $('#home-challenge').addEventListener('click',()=>startChallenge('daily'));$('#daily-challenge').addEventListener('click',()=>startChallenge('daily'));
+  $('#challenge-orthographe').addEventListener('click',()=>startChallenge('radar'));$('#challenge-grammar').addEventListener('click',()=>startChallenge('grammar'));$('#challenge-verbs').addEventListener('click',()=>startChallenge('verbs'));
+  $('#result-home').addEventListener('click',()=>showScreen('accueil'));
+  $('#retry-lesson').addEventListener('click',()=>{if(currentId.startsWith('challenge'))startChallenge(currentId.replace('challenge-',''));else startLesson(currentId);});
+  $('#reset-progress').addEventListener('click',()=>{if(confirm('Réinitialiser toute ta progression Pluméo sur cet appareil ?')){state=freshState();saveState();renderAll();toast('Progression réinitialisée.');}});
+}
+$('#daily-tip').textContent=tips[new Date().getDate()%tips.length];
+bindEvents();renderAll();
