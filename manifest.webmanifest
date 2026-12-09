@@ -1,0 +1,10 @@
+{
+  "name": "Pluméo",
+  "short_name": "Pluméo",
+  "description": "Le français un peu chaque jour.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f9ff",
+  "theme_color": "#2768d7",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
