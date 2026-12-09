@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2768d7">
+  <meta name="description" content="Pluméo, le français un peu chaque jour.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Pluméo — Le français un peu chaque jour</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#accueil" aria-label="Pluméo, accueil"><span class="brand-mark">P</span><span>Pluméo</span></a>
+      <div class="top-stats" aria-label="Statistiques">
+        <div class="stat-pill streak"><span aria-hidden="true">🔥</span><strong id="streak-count">0</strong></div>
+        <div class="stat-pill gems"><span aria-hidden="true">✦</span><strong id="xp-count">0 XP</strong></div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="screen active" id="screen-home" aria-labelledby="home-title">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">TON ESPACE D'APPRENTISSAGE</p>
+            <h1 id="home-title">On continue ?</h1>
+            <p class="muted welcome-copy">Quelques minutes aujourd'hui, et tu progresses déjà.</p>
+          </div>
+          <div class="welcome-art" aria-hidden="true"><span class="spark spark-one">✦</span><span class="book-emoji">📘</span><span class="spark spark-two">✧</span></div>
+        </div>
+
+        <section class="daily-card" aria-label="Objectif du jour">
+          <div class="daily-copy"><span class="mini-label">TON OBJECTIF DU JOUR</span><strong id="daily-progress-label">0 / 1 leçon terminée</strong><span class="muted small">Une petite séance suffit !</span></div>
+          <div class="progress-ring" id="daily-ring"><span id="daily-percent">0%</span></div>
+        </section>
+
+        <div class="section-heading"><div><p class="eyebrow">TON PARCOURS</p><h2>Les bases de l'orthographe</h2></div><span class="unit-tag">UNITÉ 1</span></div>
+        <div class="path-list" id="home-lessons"></div>
+        <button class="text-button" data-nav="parcours">Voir tout le parcours <span>→</span></button>
+      </section>
+
+      <section class="screen" id="screen-parcours" aria-labelledby="path-title">
+        <p class="eyebrow">APPRENDS À TON RYTHME</p>
+        <h1 id="path-title">Ton parcours</h1>
+        <p class="muted screen-intro">Avance leçon après leçon. Chaque étape te rapproche d'une orthographe plus sûre.</p>
+        <div class="unit-header"><div><span class="unit-tag">UNITÉ 1</span><h2>Les bases de l'orthographe</h2></div><span class="unit-icon">✍️</span></div>
+        <div class="path-list full-path" id="all-lessons"></div>
+        <div class="coming-soon"><span>🌿</span><div><strong>La suite arrive bientôt</strong><p>Les homophones, les accords et les autres unités viendront enrichir ton parcours.</p></div></div>
+      </section>
+
+      <section class="screen" id="screen-defis" aria-labelledby="challenges-title">
+        <p class="eyebrow">UN PETIT DÉFI POUR AUJOURD'HUI</p>
+        <h1 id="challenges-title">Les défis</h1>
+        <p class="muted screen-intro">Entraîne-toi avec des exercices courts pour consolider tes acquis.</p>
+        <button class="challenge-card" id="daily-challenge">
+          <span class="challenge-icon">⚡</span><span class="challenge-copy"><strong>Le défi express</strong><small>5 questions · Orthographe</small></span><span class="challenge-arrow">→</span>
+        </button>
+        <div class="tip-card"><span class="tip-icon">💡</span><div><strong>Le conseil Pluméo</strong><p>Quand tu hésites entre « -er » et « -é », essaie de remplacer le verbe par « vendre » ou « vendu ».</p></div></div>
+      </section>
+
+      <section class="screen" id="screen-profile" aria-labelledby="profile-title">
+        <p class="eyebrow">TES PROGRÈS</p>
+        <h1 id="profile-title">Ton profil</h1>
+        <div class="profile-hero"><div class="profile-avatar">✍️</div><div><strong>Apprenti Pluméo</strong><p class="muted small">Chaque leçon compte !</p></div></div>
+        <div class="stats-grid"><div class="profile-stat"><strong id="profile-xp">0</strong><span>XP gagnés</span></div><div class="profile-stat"><strong id="profile-lessons">0</strong><span>Leçons terminées</span></div><div class="profile-stat"><strong id="profile-streak">0</strong><span>Jours de série</span></div></div>
+        <div class="tip-card profile-note"><span class="tip-icon">🌟</span><div><strong>Un conseil</strong><p>La régularité est plus importante que la durée. Reviens quelques minutes chaque jour.</p></div></div>
+        <button class="reset-button" id="reset-progress">Réinitialiser ma progression</button>
+      </section>
+
+      <section class="screen" id="screen-lesson" aria-labelledby="lesson-title">
+        <div class="lesson-top"><button class="back-button" id="exit-lesson" aria-label="Quitter la leçon">‹</button><div class="lesson-progress"><div id="lesson-progress-bar"></div></div><span class="question-counter" id="question-counter">1/5</span></div>
+        <div class="lesson-content"><p class="eyebrow" id="lesson-category">ORTHOGRAPHE · UNITÉ 1</p><h1 id="lesson-title">Choisis la bonne réponse</h1><p class="muted" id="lesson-instruction">Lis la phrase et complète-la.</p>
+          <div class="question-card"><span class="question-type">À TOI DE JOUER</span><p class="question-text" id="question-text"></p><div class="answer-list" id="answer-list"></div></div>
+          <div class="feedback" id="feedback" aria-live="polite" hidden><strong id="feedback-title"></strong><p id="feedback-text"></p></div>
+        </div>
+        <div class="lesson-footer"><button class="primary-button" id="check-answer" disabled>Vérifier</button><button class="primary-button" id="next-question" hidden>Continuer</button></div>
+      </section>
+
+      <section class="screen" id="screen-result" aria-labelledby="result-title">
+        <div class="result-confetti" aria-hidden="true">✦　✧　✦</div><div class="result-icon">🎉</div><p class="eyebrow">LEÇON TERMINÉE</p><h1 id="result-title">Bravo !</h1><p class="muted" id="result-message">Tu as terminé ta séance.</p>
+        <div class="result-score"><strong id="result-xp">+20 XP</strong><span id="result-correct">5 bonnes réponses sur 5</span></div>
+        <button class="primary-button" id="result-home">Retour à l'accueil</button>
+        <button class="secondary-button" id="retry-lesson">Recommencer la leçon</button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" id="bottom-nav" aria-label="Navigation principale">
+      <button class="nav-item active" data-nav="accueil"><span class="nav-icon">⌂</span><span>Accueil</span></button>
+      <button class="nav-item" data-nav="parcours"><span class="nav-icon">◎</span><span>Parcours</span></button>
+      <button class="nav-item" data-nav="defis"><span class="nav-icon">✦</span><span>Défis</span></button>
+      <button class="nav-item" data-nav="profil"><span class="nav-icon">◉</span><span>Profil</span></button>
+    </nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "Pluméo — Le français un peu chaque jour",
+  "short_name": "Pluméo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fd",
+  "theme_color": "#2868d7",
+  "description": "Apprends l'orthographe avec Pluméo."
+}
