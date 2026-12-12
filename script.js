@@ -177,18 +177,60 @@ const lessons = [
     {type:'Grammaire',q:'Dans « Elle répond avec calme », le groupe indique…',a:['la manière','le lieu','le temps'],correct:0,why:'Avec calme indique la manière.'},
     {type:'Grammaire',q:'Quel groupe indique la cause ?',a:['à cause du vent','dans la rue','chaque matin'],correct:0,why:'À cause du vent exprime la cause.'},
     {type:'Grammaire',q:'Un complément circonstanciel est souvent…',a:['déplaçable','toujours sujet','un verbe'],correct:0,why:'Il peut souvent être déplacé ou supprimé sans détruire la phrase.'}
+  ]},
+  {id:'discours-direct',title:'Discours direct et indirect',unit:11,subtitle:'Rapporter les paroles avec justesse',icon:'🗣️',questions:[
+    {type:'Grammaire',q:'Quel signe encadre souvent les paroles au discours direct ?',a:['Les guillemets','Les parenthèses','Les crochets'],correct:0,why:'Les guillemets encadrent les paroles rapportées directement.'},
+    {type:'Grammaire',q:'« Il dit : “Je viens.” » est au discours…',a:['indirect','direct','indirect libre'],correct:1,why:'Les paroles sont reproduites telles quelles.'},
+    {type:'Grammaire',q:'Au discours indirect, les paroles sont intégrées à…',a:['une proposition','un titre','une liste'],correct:0,why:'Elles deviennent une proposition dépendant du verbe introducteur.'},
+    {type:'Grammaire',q:'« Elle annonce qu’elle part. » est au discours…',a:['direct','indirect','interrogatif'],correct:1,why:'La parole est rapportée dans une proposition introduite par que.'},
+    {type:'Grammaire',q:'Quel verbe peut introduire des paroles ?',a:['déclarer','bleu','rapidement'],correct:0,why:'Déclarer est un verbe de parole.'}
+  ]},
+  {id:'voix-active-passive',title:'Voix active et voix passive',unit:11,subtitle:'Observer le rôle du sujet',icon:'🔄',questions:[
+    {type:'Grammaire',q:'Dans « Le chat poursuit la souris », le sujet fait…',a:['l’action','subit l’action','une description'],correct:0,why:'À la voix active, le sujet accomplit l’action.'},
+    {type:'Grammaire',q:'« La souris est poursuivie par le chat » est à la voix…',a:['active','passive','impérative'],correct:1,why:'Le sujet subit l’action : voix passive.'},
+    {type:'Grammaire',q:'La voix passive se forme avec être et…',a:['un participe passé','un infinitif','un adverbe'],correct:0,why:'La forme passive associe être au participe passé.'},
+    {type:'Grammaire',q:'Dans « Le repas est préparé par Lina », le complément introduit par par est…',a:['complément d’agent','COD','sujet'],correct:0,why:'Il désigne qui réalise l’action à la voix passive.'},
+    {type:'Grammaire',q:'Quelle phrase est à la voix active ?',a:['Le livre est lu par Tom.','Tom lit le livre.','Le livre sera lu.'],correct:1,why:'Tom réalise l’action : voix active.'}
+  ]},
+  {id:'relatives',title:'Les propositions relatives',unit:12,subtitle:'Qui, que, dont et où',icon:'🧷',questions:[
+    {type:'Grammaire',q:'Dans « Le livre que je lis », le mot que est…',a:['un pronom relatif','un déterminant','un adverbe'],correct:0,why:'Que introduit une proposition relative.'},
+    {type:'Grammaire',q:'Quel pronom relatif peut remplacer un complément introduit par de ?',a:['dont','où','qui'],correct:0,why:'Dont reprend un complément construit avec de.'},
+    {type:'Grammaire',q:'« La ville où je vis » : où reprend…',a:['un lieu','une personne','une cause'],correct:0,why:'Où peut reprendre un complément de lieu.'},
+    {type:'Grammaire',q:'Dans « Le garçon qui court », qui est…',a:['sujet du verbe court','COD de court','adjectif'],correct:0,why:'Qui est sujet du verbe de la relative.'},
+    {type:'Grammaire',q:'Une proposition relative complète généralement…',a:['un nom','un adverbe','une préposition'],correct:0,why:'Elle apporte une précision sur son antécédent nominal.'}
+  ]},
+  {id:'homophones-avances',title:'Les homophones avancés',unit:13,subtitle:'Quelque, quel que, quoique et quoi que',icon:'🔤',questions:[
+    {type:'Orthographe',q:'___ tu fasses, préviens-moi.',a:['Quoi que','Quoique','Quoiqu’'],correct:0,why:'Quoi que signifie « quelle que soit la chose que ».'},
+    {type:'Orthographe',q:'___ fatigué, il continue.',a:['Quoi que','Quoique','Quel que'],correct:1,why:'Quoique signifie bien que.'},
+    {type:'Orthographe',q:'___ soit ton choix, réfléchis.',a:['Quel que','Quelque','Quoique'],correct:0,why:'Quel que s’accorde avec le nom ou attribut qui suit.'},
+    {type:'Orthographe',q:'Il reste ___ minutes.',a:['quelques','quel que','quoique'],correct:0,why:'Quelques est un déterminant indéfini.'},
+    {type:'Orthographe',q:'___ soit la difficulté, persévère.',a:['Quelle que','Quelque','Quoique'],correct:0,why:'Quelle que s’accorde avec difficulté, féminin singulier.'}
+  ]},
+  {id:'concordance-temps',title:'La concordance des temps',unit:14,subtitle:'Faire correspondre les temps dans la phrase',icon:'⏱️',questions:[
+    {type:'Conjugaison',q:'Il disait qu’il ___ plus tard.',a:['viendra','viendrait','vient'],correct:1,why:'Après un verbe introducteur au passé, le futur devient souvent conditionnel.'},
+    {type:'Conjugaison',q:'Elle pense qu’il ___ demain.',a:['viendra','viendrait','venait'],correct:0,why:'Le présent peut introduire un futur dans le discours indirect.'},
+    {type:'Conjugaison',q:'Il avait terminé quand nous ___ .',a:['arrivons','sommes arrivés','arriverons'],correct:1,why:'Le passé composé situe l’arrivée après une action déjà terminée.'},
+    {type:'Conjugaison',q:'Je savais qu’elle ___ raison.',a:['a','avait','aura'],correct:1,why:'Le verbe au passé entraîne ici l’imparfait dans la subordonnée.'},
+    {type:'Conjugaison',q:'Quand tu auras fini, nous ___ .',a:['partirons','partions','partirions'],correct:0,why:'Le futur antérieur peut être suivi du futur simple.'}
+  ]},
+  {id:'subordonnees',title:'Les propositions subordonnées',unit:15,subtitle:'Relier les idées avec précision',icon:'🧠',questions:[
+    {type:'Grammaire',q:'Une proposition subordonnée dépend…',a:['d’une autre proposition','d’un adjectif seul','d’un titre'],correct:0,why:'Elle dépend d’une proposition principale.'},
+    {type:'Grammaire',q:'Quel mot introduit souvent une subordonnée complétive ?',a:['que','mais','donc'],correct:0,why:'La conjonction que introduit souvent une complétive.'},
+    {type:'Grammaire',q:'Dans « Je pense que tu as raison », la subordonnée commence par…',a:['je','pense','que'],correct:2,why:'La proposition complétive est introduite par que.'},
+    {type:'Grammaire',q:'« Parce qu’il pleut » exprime généralement…',a:['la cause','le but','la comparaison'],correct:0,why:'Parce que introduit une cause.'},
+    {type:'Grammaire',q:'Une proposition subordonnée circonstancielle peut exprimer…',a:['le temps','uniquement un nom','une terminaison'],correct:0,why:'Elle peut exprimer le temps, la cause, le but, la condition, etc.'}
   ]}
 
 ];
 
 const challengeSets = {
-  daily:{title:'Le défi mélangé',subtitle:'Orthographe · grammaire · conjugaison',questions:[lessons[0].questions[0],lessons[2].questions[1],lessons[3].questions[4],lessons[5].questions[4],lessons[7].questions[3]]},
-  radar:{title:'Le radar à fautes',subtitle:'Trouve la phrase correctement écrite',questions:[lessons[0].questions[2],lessons[1].questions[4],lessons[2].questions[4],lessons[4].questions[5],lessons[7].questions[0]]},
-  grammar:{title:'La phrase mystère',subtitle:'Grammaire et nature des mots',questions:[lessons[0].questions[1],lessons[2].questions[1],lessons[5].questions[1],lessons[6].questions[3],lessons[7].questions[4]]},
-  verbs:{title:'Le sprint des verbes',subtitle:'Conjugaison et terminaisons',questions:[lessons[0].questions[3],lessons[3].questions[0],lessons[4].questions[4],lessons[6].questions[1],lessons[7].questions[5]]}
+  daily:{title:'Le défi mélangé',subtitle:'Orthographe · grammaire · conjugaison',questions:[[...lessons[0].questions,...lessons[2].questions]]},
+  radar:{title:'Le radar à fautes',subtitle:'Trouve la phrase correctement écrite',questions:[[...lessons[0].questions,...lessons[1].questions]]},
+  grammar:{title:'La phrase mystère',subtitle:'Grammaire et nature des mots',questions:[[...lessons[5].questions,...lessons[6].questions]]},
+  verbs:{title:'Le sprint des verbes',subtitle:'Conjugaison et terminaisons',questions:[[...lessons[10].questions,...lessons[11].questions]]}
 ,
-  mastery:{title:'Les temps en rafale',subtitle:'Présent, imparfait, futur et temps composés',questions:[lessons[10].questions[0],lessons[11].questions[0],lessons[12].questions[0],lessons[13].questions[0],lessons[14].questions[0]]},
-  grammarPlus:{title:'Les détectives de la phrase',subtitle:'COD, COI, pronoms et compléments',questions:[lessons[18].questions[0],lessons[19].questions[0],lessons[20].questions[0],lessons[21].questions[0],lessons[23].questions[0]]}
+  mastery:{title:'Les temps en rafale',subtitle:'Présent, imparfait, futur et temps composés',questions:[[...lessons[10].questions,...lessons[11].questions,...lessons[12].questions]]},
+  grammarPlus:{title:'Les détectives de la phrase',subtitle:'COD, COI, pronoms et compléments',questions:[[...lessons[18].questions,...lessons[19].questions,...lessons[20].questions]]}
 };
 const tips = [
   'Pour choisir entre « a » et « à », essaie de remplacer « a » par « avait ». Si la phrase fonctionne, c’est le verbe avoir.',
