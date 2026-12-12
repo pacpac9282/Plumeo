@@ -108,7 +108,7 @@ const lessons = [
     {type:'Conjugaison',q:'Elle ___ une couleur.',a:['choisissent','choisis','choisit'],correct:2,why:'Avec « elle », choisir s’écrit choisit.'},
     {type:"Conjugaison",q:"Vous ___ vos affaires avant de partir.",a:["finissez","finissiez","finissent"],correct:0,why:"Avec « vous », finir au présent prend la terminaison -issez."},
     {type:"Conjugaison",q:"Je ___ mon exercice.",a:["réussis","réussit","réussissons"],correct:0,why:"Réussir au présent avec « je » : je réussis."},
-    {type:"Conjugaison",q:"Ils ___ leur chambre.",a:["rangeons","rangissent","rangissent"],correct:2,why:"Les verbes du deuxième groupe prennent -issent avec « ils » : ils grandissent, finissent."}
+    {type:"Conjugaison",q:"Ils ___ leur exercice.",a:["finissent","finit","finissons"],correct:0,why:"Finir est un verbe du deuxième groupe : avec « ils », on écrit « finissent »."}
   ]},
   {id:'present-irreguliers',title:'Être, avoir, aller et faire',unit:3,subtitle:'Les quatre verbes indispensables au présent',icon:'⭐',questions:[
     {type:'Conjugaison',q:'Vous ___ prêts ?',a:['êtes','sommes','sont'],correct:0,why:'Être au présent : vous êtes.'},
@@ -234,7 +234,7 @@ const lessons = [
     {type:'Grammaire',q:'Dans « Nous partons », le pronom sujet est…',a:['partons','nous','aucun'],correct:1,why:'« Nous » est le pronom personnel sujet.'},
     {type:"Grammaire",q:"Remplace « les fleurs » : « Je ___ regarde. »",a:["leur","les","lui"],correct:1,why:"« Les » reprend un groupe nominal féminin pluriel COD : je les regarde."},
     {type:"Grammaire",q:"Remplace « à mes parents » : « Je ___ téléphone chaque dimanche. »",a:["les","leur","y"],correct:1,why:"« À mes parents » est un COI pluriel ; le pronom correspondant est « leur »."},
-    {type:"Grammaire",q:"Remplace « à Léa » : « Je pense à Léa. »",a:["Je lui pense.","J’y pense.","Je la pense."],correct:1,why:"Le pronom « y » reprend ici un complément introduit par « à » qui désigne une chose ou une idée ; avec une personne, on préfère souvent garder le groupe nominal."},
+    {type:"Grammaire",q:"Remplace « à mon examen » : « Je pense à mon examen. »",a:["Je lui pense.","J’y pense.","Je le pense."],correct:1,why:"« Y » reprend ici le complément « à mon examen », qui désigne une chose."},
     {type:"Grammaire",q:"Dans « Je leur écris », « leur » remplace…",a:["un COD pluriel","un COI pluriel","un sujet"],correct:1,why:"Écrire à quelqu’un : « leur » remplace un complément indirect pluriel."}
   ]},
   {id:'adverbes',title:'Les adverbes',unit:9,subtitle:'Préciser comment, quand ou à quel degré',icon:'💬',questions:[
@@ -343,7 +343,7 @@ const lessons = [
     {type:'Conjugaison',q:'Bien qu’il ___ tard, nous continuons.',a:['est','soit','sera'],correct:1,why:'« Bien que » introduit une concession et se construit avec le subjonctif.'},
     {type:'Grammaire',q:'Quelle phrase exprime une éventualité plutôt qu’un fait certain ?',a:['Je sais qu’il vient.','Il est possible qu’il vienne.','Je constate qu’il vient.'],correct:1,why:'« Il est possible que » marque une possibilité et appelle le subjonctif.'},
     {type:'Conjugaison',q:'« Pour que nous ___ à l’heure, partons maintenant. »',a:['arrivons','arriverons','arrivions'],correct:2,why:'« Pour que » exprime le but et demande le subjonctif : que nous arrivions.'},
-    {type:"Conjugaison",q:"Il est certain qu’elle ___ la vérité.",a:["dise","dit","dira"],correct:1,why:"Après « il est certain que » dans une phrase affirmative, on emploie normalement l’indicatif : « elle dit »."},
+    {type:"Conjugaison",q:"Il est certain qu’elle ___ la réponse.",a:["connaisse","connaît","connaîtrait"],correct:1,why:"Après « il est certain que » dans une phrase affirmative, on emploie normalement l’indicatif : « elle connaît »."},
     {type:"Conjugaison",q:"Je ne pense pas qu’ils ___ prêts.",a:["sont","soient","seront"],correct:1,why:"La négation de « penser » marque ici le doute et appelle le subjonctif : « qu’ils soient »."},
     {type:"Conjugaison",q:"Je suis heureux que tu ___ là.",a:["sois","es","seras"],correct:0,why:"Une émotion exprimée par « être heureux que » appelle le subjonctif."},
     {type:"Conjugaison",q:"Il est possible qu’elles ___ en retard.",a:["sont","soient","seront"],correct:1,why:"« Il est possible que » exprime une éventualité et appelle le subjonctif."}
