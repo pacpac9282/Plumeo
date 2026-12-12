@@ -15,8 +15,8 @@ const wallet=document.querySelector('.top-stats .gems');
 if(wallet&&!$('#xp-shop-button')){wallet.id='xp-shop-button';wallet.setAttribute('role','button');wallet.setAttribute('tabindex','0');wallet.setAttribute('aria-label','Ouvrir la boutique avec mes XP');wallet.addEventListener('click',openShop);wallet.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openShop();}});}
 const pathIcon=nav?.querySelector('[data-nav="parcours"] .nav-icon');if(pathIcon)pathIcon.textContent='🗺️';
 const challengeIcon=nav?.querySelector('[data-nav="defis"] .nav-icon');if(challengeIcon)challengeIcon.textContent='🎯';
-const homeIcon=nav?.querySelector('[data-nav="accueil"] .nav-icon');if(homeIcon)homeIcon.textContent='⌂';
-const homeContinue=$('#home-continue');if(homeContinue)homeContinue.onclick=()=>{document.querySelector('[data-nav="parcours"]')?.click();};
+const homeIcon=nav?.querySelector('[data-nav="accueil"] .nav-icon');if(homeIcon)homeIcon.textContent='🏠';
+const homeContinue=$('#home-continue');if(homeContinue)homeContinue.onclick=()=>{if(typeof window.plumeoContinueNextLesson==='function')window.plumeoContinueNextLesson();};
 const flameToggle=$('#flame-mode-toggle');if(flameToggle)flameToggle.onchange=()=>{localStorage.setItem('plumeo-flame-mode',String(flameToggle.checked));render();updateFlamePanel();};
 const flameNav=$('#streak-open');if(flameNav)flameNav.addEventListener('click',()=>setTimeout(updateFlamePanel,0));
 
