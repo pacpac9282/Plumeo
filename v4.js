@@ -6,6 +6,7 @@ const items=[
 {id:'star',name:'Collier étoile',kind:'Cou',price:55,emoji:'⭐'},{id:'scarf',name:'Écharpe menthe',kind:'Cou',price:80,emoji:'🧣'},{id:'bow',name:'Nœud papillon',kind:'Cou',price:110,emoji:'🎀'},{id:'bell',name:'Petit grelot',kind:'Cou',price:95,emoji:'🔔'},{id:'ribbon',name:'Ruban bleu',kind:'Cou',price:60,emoji:'🎗️'},{id:'flower-collar',name:'Collier fleuri',kind:'Cou',price:125,emoji:'🌸'},
 {id:'wings',name:'Ailes féeriques',kind:'Spécial',price:160,emoji:'🪽'},{id:'flower',name:'Fleur porte-bonheur',kind:'Spécial',price:125,emoji:'🌼'},{id:'sparkles',name:'Poussière magique',kind:'Spécial',price:180,emoji:'✨'},{id:'heart',name:'Cœur tendre',kind:'Spécial',price:100,emoji:'💖'},{id:'rainbow',name:'Arc-en-ciel',kind:'Spécial',price:190,emoji:'🌈'},{id:'book',name:'Mini-livre',kind:'Spécial',price:115,emoji:'📘'},{id:'leaf',name:'Feuille porte-bonheur',kind:'Spécial',price:90,emoji:'🍀'},{id:'startrail',name:'Traînée d’étoiles',kind:'Spécial',price:210,emoji:'🌟'}];
 let data;try{data=Object.assign({owned:[],equipped:[],mascot:0},JSON.parse(localStorage.getItem(KEY)||'{}'));}catch{data={owned:[],equipped:[],mascot:0};}
+data.mascot=Number(data.mascot)===1?1:0;
 data.photos=Array.isArray(data.photos)?data.photos:[null,null];
 data.mascotNames=Array.isArray(data.mascotNames)?data.mascotNames:['Mascotte 1','Mascotte 2'];
 if(!Array.isArray(data.mascots)){
