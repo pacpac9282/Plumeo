@@ -25,3 +25,38 @@
 .journey-stop:nth-child(odd){transform:translateX(-10px)}.journey-stop:nth-child(even){transform:translateX(10px)}
 .mascot-preview[data-mascot="0"] .overlay-tête{left:41%;top:2%}.mascot-preview[data-mascot="0"] .overlay-yeux{left:40%;top:40%}.mascot-preview[data-mascot="0"] .overlay-cou{left:42%;bottom:13%}
 .mascot-preview[data-mascot="1"] .overlay-tête{left:48%;top:1%}.mascot-preview[data-mascot="1"] .overlay-yeux{left:46%;top:37%}.mascot-preview[data-mascot="1"] .overlay-cou{left:47%;bottom:15%}
+
+
+/* Pluméo V5 — hiérarchie d'accueil, boutique XP et progression flamboyante */
+.v5-continue{position:relative;width:100%;display:flex;align-items:center;gap:14px;margin:17px 0 20px;padding:18px 17px;border:0;border-radius:22px;background:linear-gradient(112deg,#176fbd 0%,#238b83 100%);color:#fff;text-align:left;box-shadow:0 12px 25px rgba(30,112,166,.22);cursor:pointer;min-height:100px}
+.v5-play{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:16px;background:rgba(255,255,255,.2);font-size:18px}
+.v5-continue-copy{display:flex;flex-direction:column;gap:5px;flex:1;min-width:0}
+.v5-continue-copy strong{font-size:19px;letter-spacing:-.3px}
+.v5-continue-copy small{font-size:11px;color:#e3f6ff}
+.v5-continue>b{font-size:25px}
+.v5-series-track{height:5px;border-radius:99px;background:#ffffff45;overflow:hidden;margin-top:3px}
+.v5-series-track i{display:block;height:100%;width:0;background:#fff;border-radius:99px;transition:width .3s}
+#home-continue{order:-1}
+.home-journey-card{margin-top:5px}
+.home-journey-card .journey-cta{opacity:.82}
+#xp-shop-button{border:0;cursor:pointer;font:inherit}
+#xp-shop-button:active,.v5-continue:active{transform:translateY(1px)}
+#screen-boutique .mascot-panel{overflow:hidden;background:linear-gradient(180deg,#fff 0%,#f8fbff 100%);border-color:#e4edf7;box-shadow:0 8px 25px rgba(37,76,122,.07)}
+#screen-boutique .mascot-stage{position:relative;min-height:315px;padding:14px 12px 18px;overflow:hidden;background:radial-gradient(ellipse at 50% 35%,#fff 0%,#f1f6fc 72%,#eaf1f9 100%)}
+#screen-boutique .mascot-preview{width:100%;max-width:290px;height:275px;position:relative;z-index:1}
+#screen-boutique .mascot-photo{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center center;image-rendering:auto;filter:drop-shadow(0 9px 13px rgba(30,55,85,.13))}
+#screen-boutique .mascot-overlays span{font-size:clamp(25px,8vw,36px);line-height:1}
+#screen-boutique .mascot-stage:before{content:attr(data-flame-label);position:absolute;bottom:10px;left:50%;transform:translateX(-50%);z-index:2;white-space:nowrap;font-size:10px;font-weight:800;color:#71849b}
+#screen-boutique .mascot-stage[data-flame="1"]:after,#screen-boutique .mascot-stage[data-flame="2"]:after,#screen-boutique .mascot-stage[data-flame="3"]:after{content:"";position:absolute;inset:10px 12%;border-radius:48%;pointer-events:none;z-index:0;animation:mascotFlame 2.4s ease-in-out infinite}
+#screen-boutique .mascot-stage[data-flame="1"]:after{box-shadow:0 0 15px 3px rgba(255,177,76,.22)}
+#screen-boutique .mascot-stage[data-flame="2"]:after{box-shadow:0 0 24px 8px rgba(255,130,49,.35),inset 0 0 22px rgba(255,177,76,.18)}
+#screen-boutique .mascot-stage[data-flame="3"]:after{box-shadow:0 0 32px 12px rgba(255,95,34,.48),inset 0 0 30px rgba(255,156,45,.28);animation:mascotInferno 1.25s ease-in-out infinite}
+@keyframes mascotFlame{0%,100%{opacity:.55;transform:scale(.98)}50%{opacity:1;transform:scale(1.02)}}
+@keyframes mascotInferno{0%,100%{opacity:.72;transform:scale(.97)}50%{opacity:1;transform:scale(1.04)}}
+.nav-avatar{width:23px;height:23px;border-radius:50%;background-size:cover!important;background-position:center!important;border:2px solid #d6e5f7;display:inline-block;font-size:0!important}
+#screen-boutique .mascot-tabs button{font-size:12px;padding:11px}
+#screen-boutique .item-art{height:76px;font-size:36px}
+#screen-boutique .shop-item>strong{min-height:30px}
+#screen-boutique .shop-section-head h2{font-size:18px}
+#screen-boutique .mascot-photo-controls{display:none}
+@media(max-width:390px){.v5-continue{padding:15px 13px;gap:11px}.v5-continue-copy strong{font-size:17px}#screen-boutique .mascot-stage{min-height:285px}#screen-boutique .mascot-preview{height:245px}}
