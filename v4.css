@@ -228,3 +228,22 @@
 body{touch-action:manipulation}
 
 .mascot-settings-shortcut button{border:0;border-radius:12px;padding:10px 14px;background:#2768d7;color:#fff;font-size:12px;font-weight:800}
+
+/* Correctifs boutique — V6.2 */
+#screen-boutique .mascot-stage{min-height:320px;padding:12px 10px 18px;overflow:hidden}
+#screen-boutique .mascot-preview{width:min(100%,290px);height:290px;max-width:290px;margin:auto;flex:0 1 290px}
+#screen-boutique .mascot-photo{width:100%;height:100%;object-fit:contain;object-position:center center;image-rendering:auto}
+#screen-boutique .mascot-panel{overflow:visible}
+#screen-boutique .mascot-name-settings{margin:12px 0 10px;position:relative;z-index:2}
+.mascot-editor-menu{margin:10px 0 18px;border:1px solid #e1eaf5;border-radius:14px;background:#f8fbff;overflow:hidden}
+.mascot-editor-menu>summary{padding:12px 14px;cursor:pointer;list-style:none;color:#365b89;font-size:12px;font-weight:850}
+.mascot-editor-menu>summary::-webkit-details-marker{display:none}
+.mascot-editor-menu>summary:after{content:"＋";float:right}
+.mascot-editor-menu[open]>summary:after{content:"−"}
+.mascot-editor-menu .mascot-editor{max-width:none;border:0;border-top:1px solid #e7eef7;border-radius:0;background:#fff;grid-template-columns:1fr auto;padding:13px}
+#screen-boutique .mascot-tabs button{min-width:0}
+.flame-mascot-tabs{display:flex;gap:8px;justify-content:center;margin:10px 0}
+.flame-mascot-tabs button{border:1px solid #e1eaf5;background:#f7f9fc;color:#687d97;border-radius:12px;padding:9px 14px;font-size:11px;font-weight:850}
+.flame-mascot-tabs button.selected{background:#eaf2ff;border-color:#cfe0fb;color:#2768d7}
+#screen-flammes .flame-preview-frame{min-height:190px}
+@media(max-width:390px){#screen-boutique .mascot-stage{min-height:285px}#screen-boutique .mascot-preview{height:255px;max-width:255px}}
