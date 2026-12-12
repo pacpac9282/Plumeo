@@ -499,4 +499,5 @@ bindEvents();renderAll();checkDailyReminder();
 
 // API V4 : les achats utilisent le même état en mémoire que les leçons, sans écraser les XP.
 window.plumeoContinueNextLesson=function(){const next=lessons.find(item=>!state.completed.includes(item.id));if(!next){toast('Bravo, tu as terminé tous les cours disponibles !');return;}startLesson(next.id);};
+window.plumeoV4GetXP=function(){return state.xp;};
 window.plumeoV4SpendXP=function(amount){amount=Math.max(0,Number(amount)||0);if(state.xp<amount)return false;state.xp-=amount;saveState();return true;};
