@@ -60,3 +60,35 @@
 #screen-boutique .shop-section-head h2{font-size:18px}
 #screen-boutique .mascot-photo-controls{display:none}
 @media(max-width:390px){.v5-continue{padding:15px 13px;gap:11px}.v5-continue-copy strong{font-size:17px}#screen-boutique .mascot-stage{min-height:285px}#screen-boutique .mascot-preview{height:245px}}
+
+/* V5.1 finale — accueil, navigation et mascottes */
+#screen-accueil .home-journey-card{padding:18px;margin-top:8px}
+#screen-accueil .home-journey-head{margin-bottom:13px}
+#screen-accueil .v51-continue{width:100%;display:flex;align-items:center;gap:12px;padding:13px 14px;margin:0 0 15px;border:0;border-radius:16px;background:linear-gradient(110deg,#2768d7,#258f86);color:#fff;text-align:left;box-shadow:0 6px 15px rgba(39,104,215,.18)}
+#screen-accueil .v51-play{width:39px;height:39px;display:grid;place-items:center;flex:0 0 39px;border-radius:12px;background:#ffffff25}
+#screen-accueil .v51-continue>span:nth-child(2){display:flex;flex-direction:column;gap:3px;flex:1}
+#screen-accueil .v51-continue strong{font-size:16px;font-weight:900}
+#screen-accueil .v51-continue small{font-size:10px;color:#e8f4ff}
+#screen-accueil .v51-continue>b{font-size:23px}
+#screen-accueil .home-journey-body{margin-top:0}
+#screen-accueil .journey-cta{display:none!important}
+#screen-accueil .lower-heading{margin-top:20px}
+#xp-shop-button{cursor:pointer;min-height:0;padding:0 12px!important;font-size:inherit!important;box-shadow:none!important}
+#xp-shop-button strong{font-size:12px!important}
+#xp-shop-button span{font-size:14px!important}
+.bottom-nav .nav-item[data-nav="accueil"] .nav-icon{color:#327bdc}
+.bottom-nav .nav-item[data-nav="parcours"] .nav-icon{color:#3c9b82}
+.bottom-nav .nav-item[data-nav="defis"] .nav-icon{color:#8a70d8}
+.bottom-nav .nav-item[data-nav="profil"] .nav-icon{color:#d28b43}
+.bottom-nav .nav-item .nav-icon{font-size:22px}
+.nav-avatar{object-fit:cover}
+#screen-boutique .mascot-preview{height:300px;max-width:100%;overflow:hidden;border-radius:22px}
+#screen-boutique .mascot-photo{width:100%;height:100%;object-fit:contain;object-position:center bottom;border-radius:22px;clip-path:inset(0 round 22px);image-rendering:auto}
+#screen-boutique .mascot-stage{overflow:hidden;border-radius:22px}
+#screen-flammes .flame-mascot-card{margin-top:16px;padding:18px;border:1px solid #e6edf6;border-radius:20px;background:#fff;text-align:center}
+.flame-mascot-card h2{margin:0 0 6px;font-size:18px}.flame-mascot-card p{margin:0 0 12px;color:#74839a;font-size:12px}
+#flame-mascot-preview{min-height:180px;display:grid;place-items:center}
+#flame-mascot-preview img{max-width:220px;max-height:180px;object-fit:contain;border-radius:18px}
+.flame-toggle{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto;font-size:13px;font-weight:800}
+.flame-mascot-card>small{font-size:10px;color:#7e8ba0}
+.mascot-fire-effects{display:none!important}
