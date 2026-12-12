@@ -64,7 +64,121 @@ const lessons = [
     {type:'Orthographe',q:'Complète : « Elle ___ partie tôt. »',a:['est','et','ait'],correct:0,why:'« Est » est l’auxiliaire être : elle est partie.'},
     {type:'Grammaire',q:'Dans « Les enfants jouent dehors », quel est le complément de lieu ?',a:['Les enfants','jouent','dehors'],correct:2,why:'« Dehors » indique où se déroule l’action.'},
     {type:'Conjugaison',q:'Si j’avais le temps, je ___ davantage.',a:['lis','lirais','lirai'],correct:1,why:'Après « si j’avais », la conséquence s’exprime ici au conditionnel : je lirais.'}
+  ]},
+
+  {id:'present-1',title:'Le présent du 1er groupe',unit:3,subtitle:'Les verbes en -er à toutes les personnes',icon:'✍️',questions:[
+    {type:'Conjugaison',q:'Nous ___ une histoire.',a:['racontons','racontez','racontent'],correct:0,why:'Avec « nous », les verbes en -er prennent -ons : nous racontons.'},
+    {type:'Conjugaison',q:'Tu ___ très vite.',a:['parle','parles','parlent'],correct:1,why:'Avec « tu », la terminaison du présent est -es : tu parles.'},
+    {type:'Conjugaison',q:'Elles ___ dans la cour.',a:['joue','joues','jouent'],correct:2,why:'Avec « elles », on écrit -ent : elles jouent.'},
+    {type:'Conjugaison',q:'Je ___ mes devoirs.',a:['termine','termines','terminent'],correct:0,why:'Avec « je », on écrit généralement -e pour les verbes en -er.'},
+    {type:'Conjugaison',q:'Vous ___ la réponse.',a:['trouve','trouvez','trouvent'],correct:1,why:'Avec « vous », la terminaison est -ez : vous trouvez.'}
+  ]},
+  {id:'present-2',title:'Le présent des verbes en -ir',unit:3,subtitle:'Réussir, choisir, grandir et leurs terminaisons',icon:'🌱',questions:[
+    {type:'Conjugaison',q:'Je ___ mon exercice.',a:['réussis','réussit','réussissons'],correct:0,why:'Réussir au présent : je réussis.'},
+    {type:'Conjugaison',q:'Nous ___ notre chemin.',a:['choisissez','choisissons','choisissent'],correct:1,why:'Avec « nous », réussir et choisir prennent -issons.'},
+    {type:'Conjugaison',q:'Ils ___ rapidement.',a:['grandit','grandissent','grandissons'],correct:1,why:'Avec « ils », grandir s’écrit grandissent.'},
+    {type:'Conjugaison',q:'Tu ___ de jour en jour.',a:['maigris','maigrit','maigrissent'],correct:0,why:'Avec « tu », la terminaison est -is.'},
+    {type:'Conjugaison',q:'Elle ___ une couleur.',a:['choisissent','choisis','choisit'],correct:2,why:'Avec « elle », choisir s’écrit choisit.'}
+  ]},
+  {id:'present-irreguliers',title:'Être, avoir, aller et faire',unit:3,subtitle:'Les quatre verbes indispensables au présent',icon:'⭐',questions:[
+    {type:'Conjugaison',q:'Vous ___ prêts ?',a:['êtes','sommes','sont'],correct:0,why:'Être au présent : vous êtes.'},
+    {type:'Conjugaison',q:'Nous ___ deux stylos.',a:['avez','avons','ont'],correct:1,why:'Avoir au présent : nous avons.'},
+    {type:'Conjugaison',q:'Elles ___ au cinéma.',a:['va','allez','vont'],correct:2,why:'Aller au présent : elles vont.'},
+    {type:'Conjugaison',q:'Tu ___ un dessin.',a:['fais','fait','faisons'],correct:0,why:'Faire au présent : tu fais.'},
+    {type:'Conjugaison',q:'Je ___ en avance.',a:['es','suis','est'],correct:1,why:'Être au présent : je suis.'}
+  ]},
+  {id:'imparfait',title:'L’imparfait',unit:4,subtitle:'Décrire le passé et raconter les habitudes',icon:'🕰️',questions:[
+    {type:'Conjugaison',q:'Quand j’étais petit, je ___ souvent ici.',a:['joue','jouais','jouerai'],correct:1,why:'L’imparfait décrit une habitude passée : je jouais.'},
+    {type:'Conjugaison',q:'Nous ___ toujours ensemble.',a:['mangions','mangeons','mangerons'],correct:0,why:'À l’imparfait, manger avec nous donne mangions.'},
+    {type:'Conjugaison',q:'Vous ___ très vite.',a:['courrez','couriez','courez'],correct:1,why:'Courir à l’imparfait : vous couriez.'},
+    {type:'Conjugaison',q:'Elle ___ un livre chaque soir.',a:['lisait','lira','lit'],correct:0,why:'Lire à l’imparfait : elle lisait.'},
+    {type:'Conjugaison',q:'Ils ___ souvent la mer.',a:['voient','verront','voyaient'],correct:2,why:'Voir à l’imparfait : ils voyaient.'}
+  ]},
+  {id:'futur',title:'Le futur simple',unit:4,subtitle:'Parler de ce qui arrivera demain',icon:'🚀',questions:[
+    {type:'Conjugaison',q:'Demain, je ___ mes amis.',a:['retrouve','retrouverai','retrouvais'],correct:1,why:'Le futur simple de retrouver avec je est retrouverai.'},
+    {type:'Conjugaison',q:'Nous ___ bientôt.',a:['partirons','partions','partons'],correct:0,why:'Partir au futur : nous partirons.'},
+    {type:'Conjugaison',q:'Tu ___ la réponse.',a:['sauras','savais','sais'],correct:0,why:'Savoir au futur : tu sauras.'},
+    {type:'Conjugaison',q:'Elles ___ à huit heures.',a:['arrivaient','arriveront','arrivent'],correct:1,why:'Arriver au futur : elles arriveront.'},
+    {type:'Conjugaison',q:'Vous ___ le train.',a:['prendrez','preniez','prenez'],correct:0,why:'Prendre au futur : vous prendrez.'}
+  ]},
+  {id:'passe-compose',title:'Le passé composé',unit:5,subtitle:'Auxiliaire et participe passé',icon:'📚',questions:[
+    {type:'Conjugaison',q:'Hier, nous ___ un film.',a:['avons regardé','sommes regarder','regardions'],correct:0,why:'Le passé composé de regarder se forme avec avoir + regardé.'},
+    {type:'Conjugaison',q:'Elle ___ tôt.',a:['a arrivé','est arrivée','est arriver'],correct:1,why:'Arriver se conjugue avec être ; le participe passé s’accorde avec elle.'},
+    {type:'Conjugaison',q:'Ils ___ leurs affaires.',a:['ont préparé','sont préparer','ont préparés'],correct:0,why:'Préparer se conjugue ici avec avoir : ils ont préparé.'},
+    {type:'Conjugaison',q:'Tu ___ ton sac ?',a:['as perdu','es perdu','a perdu'],correct:0,why:'Perdre se conjugue avec avoir : tu as perdu.'},
+    {type:'Conjugaison',q:'Elles ___ à midi.',a:['sont parties','ont parti','sont parti'],correct:0,why:'Partir se conjugue avec être et s’accorde au féminin pluriel.'}
+  ]},
+  {id:'plus-que-parfait',title:'Le plus-que-parfait',unit:5,subtitle:'Une action déjà terminée dans le passé',icon:'⌛',questions:[
+    {type:'Conjugaison',q:'Quand je suis arrivé, il ___ déjà.',a:['partait','était parti','partira'],correct:1,why:'Le plus-que-parfait exprime une action antérieure : était parti.'},
+    {type:'Conjugaison',q:'Nous ___ avant la pluie.',a:['avions terminé','avons terminer','terminerons'],correct:0,why:'Avoir à l’imparfait + participe passé : avions terminé.'},
+    {type:'Conjugaison',q:'Elle ___ son repas.',a:['avait fini','aura fini','a finir'],correct:0,why:'Le plus-que-parfait de finir : elle avait fini.'},
+    {type:'Conjugaison',q:'Ils ___ la consigne.',a:['avaient compris','ont comprendre','comprendront'],correct:0,why:'Comprendre au plus-que-parfait : ils avaient compris.'},
+    {type:'Conjugaison',q:'Tu ___ avant moi.',a:['étais arrivé','es arriver','seras arrivé'],correct:0,why:'Arriver avec être à l’imparfait + participe passé : tu étais arrivé.'}
+  ]},
+  {id:'conditionnel',title:'Le conditionnel présent',unit:6,subtitle:'Exprimer un souhait ou une possibilité',icon:'💭',questions:[
+    {type:'Conjugaison',q:'À ta place, je ___ plus tôt.',a:['partirai','partais','partirais'],correct:2,why:'Le conditionnel exprime ici un conseil : je partirais.'},
+    {type:'Conjugaison',q:'Nous ___ bien vous aider.',a:['voudrions','voulons','voudrons'],correct:0,why:'Vouloir au conditionnel avec nous : nous voudrions.'},
+    {type:'Conjugaison',q:'Elle ___ voyager.',a:['aimerait','aimera','aimait'],correct:0,why:'Aimer au conditionnel avec elle : aimerait.'},
+    {type:'Conjugaison',q:'Vous ___ venir demain ?',a:['pourriez','pouvez','pourrez'],correct:0,why:'Le conditionnel rend la demande plus polie : pourriez-vous.'},
+    {type:'Conjugaison',q:'Ils ___ rester.',a:['peuvent','pourraient','pourront'],correct:1,why:'Pouvoir au conditionnel avec ils : pourraient.'}
+  ]},
+  {id:'subjonctif',title:'Le subjonctif présent',unit:6,subtitle:'Après il faut que, bien que et pour que',icon:'🌟',questions:[
+    {type:'Conjugaison',q:'Il faut que tu ___ attentif.',a:['es','sois','seras'],correct:1,why:'Après « il faut que », on emploie le subjonctif : que tu sois.'},
+    {type:'Conjugaison',q:'Je veux qu’elle ___ avec nous.',a:['vient','vienne','viendra'],correct:1,why:'Venir au subjonctif : qu’elle vienne.'},
+    {type:'Conjugaison',q:'Bien que nous ___ fatigués, nous continuons.',a:['sommes','soyons','serons'],correct:1,why:'Être au subjonctif avec nous : soyons.'},
+    {type:'Conjugaison',q:'Il faut que vous ___ la vérité.',a:['dites','disiez','direz'],correct:1,why:'Dire au subjonctif avec vous : disiez.'},
+    {type:'Conjugaison',q:'Pour qu’ils ___ réussir, aidons-les.',a:['peuvent','pourront','puissent'],correct:2,why:'Pouvoir au subjonctif avec ils : puissent.'}
+  ]},
+  {id:'imperatif',title:'L’impératif',unit:7,subtitle:'Donner un conseil, un ordre ou une consigne',icon:'📣',questions:[
+    {type:'Conjugaison',q:'___ la porte, s’il te plaît.',a:['Ferme','Fermes','Fermer'],correct:0,why:'À l’impératif, ferme ne prend pas de s avec tu pour les verbes en -er.'},
+    {type:'Conjugaison',q:'___ attentifs !',a:['Soyez','Êtes','Être'],correct:0,why:'L’impératif de être avec vous est soyez.'},
+    {type:'Conjugaison',q:'___ confiance en toi.',a:['Aies','Aie','As'],correct:1,why:'L’impératif de avoir avec tu est aie.'},
+    {type:'Conjugaison',q:'___ doucement.',a:['Parles','Parle','Parler'],correct:1,why:'L’impératif de parler avec tu est parle.'},
+    {type:'Conjugaison',q:'___ vos cahiers.',a:['Ouvrez','Ouvrent','Ouvrir'],correct:0,why:'L’impératif de ouvrir avec vous est ouvrez.'}
+  ]},
+  {id:'accord-participe',title:'L’accord du participe passé',unit:7,subtitle:'Accorder avec être et repérer le COD',icon:'🔎',questions:[
+    {type:'Orthographe',q:'Elles sont ___ tôt.',a:['arrivé','arrivées','arrivés'],correct:1,why:'Avec être, le participe passé s’accorde avec le sujet : féminin pluriel.'},
+    {type:'Orthographe',q:'Les lettres que j’ai ___ sont ici.',a:['écrit','écrites','écrite'],correct:1,why:'Avec avoir, le COD placé avant le verbe entraîne l’accord : lettres écrites.'},
+    {type:'Orthographe',q:'Il a ___ ses clés.',a:['perdu','perdue','perdus'],correct:0,why:'Avec avoir, le COD est après le verbe : pas d’accord ici.'},
+    {type:'Orthographe',q:'Paul et Léa sont ___ ensemble.',a:['venu','venus','venues'],correct:1,why:'Avec être, accord au masculin pluriel pour Paul et Léa.'},
+    {type:'Orthographe',q:'Les chansons que nous avons ___ étaient belles.',a:['chanté','chantées','chantés'],correct:1,why:'Le COD « chansons » est placé avant : chantées.'}
+  ]},
+  {id:'sujet-verbe',title:'Accorder le verbe avec son sujet',unit:8,subtitle:'Même quand le sujet est éloigné',icon:'🔗',questions:[
+    {type:'Grammaire',q:'Le groupe de musiciens ___ sur scène.',a:['arrivent','arrive','arrives'],correct:1,why:'Le noyau du sujet est « groupe », singulier : arrive.'},
+    {type:'Grammaire',q:'Les enfants de ma voisine ___ ici.',a:['joue','jouent','joues'],correct:1,why:'Le noyau du sujet est « enfants », pluriel : jouent.'},
+    {type:'Grammaire',q:'Ni Paul ni Léa ne ___ en retard.',a:['sont','est','être'],correct:0,why:'Avec ni… ni… et deux sujets coordonnés, le pluriel est naturel ici.'},
+    {type:'Grammaire',q:'Une foule de visiteurs ___ le musée.',a:['découvrent','découvre','découvres'],correct:1,why:'Le sujet grammatical est « une foule », singulier.'},
+    {type:'Grammaire',q:'Toi et moi ___ prêts.',a:['sommes','êtes','sont'],correct:0,why:'« Toi et moi » correspond à nous : nous sommes.'}
+  ]},
+  {id:'cod-coi',title:'COD et COI',unit:8,subtitle:'Identifier les compléments du verbe',icon:'🧩',questions:[
+    {type:'Grammaire',q:'Dans « Lina regarde le ciel », quel est le COD ?',a:['Lina','regarde','le ciel'],correct:2,why:'Lina regarde quoi ? Le ciel : COD.'},
+    {type:'Grammaire',q:'Dans « Il parle à sa sœur », quel est le COI ?',a:['Il','parle','à sa sœur'],correct:2,why:'Il parle à qui ? À sa sœur : COI.'},
+    {type:'Grammaire',q:'Dans « Nous écrivons une carte », le complément répond à…',a:['écrivons quoi ?','écrivons où ?','qui écrit ?'],correct:0,why:'Une carte répond à « écrivons quoi ? » : COD.'},
+    {type:'Grammaire',q:'Dans « Elle pense à ses vacances », le groupe souligné serait…',a:['un COD','un COI','un sujet'],correct:1,why:'Penser à quelque chose : le complément est introduit par une préposition.'},
+    {type:'Grammaire',q:'Dans « Tom téléphone à son ami », le COI est…',a:['Tom','téléphone','à son ami'],correct:2,why:'Téléphone à qui ? À son ami : COI.'}
+  ]},
+  {id:'pronoms',title:'Les pronoms',unit:9,subtitle:'Éviter les répétitions et reprendre un nom',icon:'🪄',questions:[
+    {type:'Grammaire',q:'« Léa chante. ___ est contente. »',a:['Il','Elle','Ils'],correct:1,why:'Elle reprend le nom féminin singulier Léa.'},
+    {type:'Grammaire',q:'Dans « Je le regarde », « le » est…',a:['un pronom','un adjectif','un verbe'],correct:0,why:'« Le » remplace un nom : c’est un pronom personnel.'},
+    {type:'Grammaire',q:'« Les fleurs ? Je ___ arrose. »',a:['les','leur','lui'],correct:0,why:'« Les » reprend le COD pluriel « les fleurs ».'},
+    {type:'Grammaire',q:'Quel pronom remplace « à mes parents » ?',a:['les','leur','eux-mêmes'],correct:1,why:'Le COI pluriel « à mes parents » peut être repris par leur.'},
+    {type:'Grammaire',q:'Dans « Nous partons », le pronom sujet est…',a:['partons','nous','aucun'],correct:1,why:'« Nous » est le pronom personnel sujet.'}
+  ]},
+  {id:'adverbes',title:'Les adverbes',unit:9,subtitle:'Préciser comment, quand ou à quel degré',icon:'💬',questions:[
+    {type:'Grammaire',q:'Dans « Elle parle doucement », l’adverbe est…',a:['elle','parle','doucement'],correct:2,why:'Doucement précise la manière de parler.'},
+    {type:'Grammaire',q:'Quel mot est un adverbe de temps ?',a:['demain','maison','rapide'],correct:0,why:'Demain indique le moment : adverbe de temps.'},
+    {type:'Grammaire',q:'Dans « Il est très grand », « très » précise…',a:['le nom','l’adjectif','le sujet'],correct:1,why:'Très modifie l’adjectif grand.'},
+    {type:'Grammaire',q:'Quel adverbe indique le lieu ?',a:['souvent','ici','beaucoup'],correct:1,why:'Ici indique un lieu.'},
+    {type:'Grammaire',q:'« Elle court rapidement » : rapidement indique…',a:['la manière','la quantité','la négation'],correct:0,why:'Rapidement indique comment elle court.'}
+  ]},
+  {id:'complements',title:'Les compléments circonstanciels',unit:10,subtitle:'Lieu, temps, manière et cause',icon:'🧭',questions:[
+    {type:'Grammaire',q:'Dans « Demain, nous partirons », « demain » indique…',a:['le lieu','le temps','la manière'],correct:1,why:'Demain est un complément circonstanciel de temps.'},
+    {type:'Grammaire',q:'Dans « Il joue dans le jardin », le groupe indique…',a:['le lieu','la cause','le temps'],correct:0,why:'Dans le jardin indique le lieu.'},
+    {type:'Grammaire',q:'Dans « Elle répond avec calme », le groupe indique…',a:['la manière','le lieu','le temps'],correct:0,why:'Avec calme indique la manière.'},
+    {type:'Grammaire',q:'Quel groupe indique la cause ?',a:['à cause du vent','dans la rue','chaque matin'],correct:0,why:'À cause du vent exprime la cause.'},
+    {type:'Grammaire',q:'Un complément circonstanciel est souvent…',a:['déplaçable','toujours sujet','un verbe'],correct:0,why:'Il peut souvent être déplacé ou supprimé sans détruire la phrase.'}
   ]}
+
 ];
 
 const challengeSets = {
@@ -72,6 +186,9 @@ const challengeSets = {
   radar:{title:'Le radar à fautes',subtitle:'Trouve la phrase correctement écrite',questions:[lessons[0].questions[2],lessons[1].questions[4],lessons[2].questions[4],lessons[4].questions[5],lessons[7].questions[0]]},
   grammar:{title:'La phrase mystère',subtitle:'Grammaire et nature des mots',questions:[lessons[0].questions[1],lessons[2].questions[1],lessons[5].questions[1],lessons[6].questions[3],lessons[7].questions[4]]},
   verbs:{title:'Le sprint des verbes',subtitle:'Conjugaison et terminaisons',questions:[lessons[0].questions[3],lessons[3].questions[0],lessons[4].questions[4],lessons[6].questions[1],lessons[7].questions[5]]}
+,
+  mastery:{title:'Les temps en rafale',subtitle:'Présent, imparfait, futur et temps composés',questions:[lessons[10].questions[0],lessons[11].questions[0],lessons[12].questions[0],lessons[13].questions[0],lessons[14].questions[0]]},
+  grammarPlus:{title:'Les détectives de la phrase',subtitle:'COD, COI, pronoms et compléments',questions:[lessons[18].questions[0],lessons[19].questions[0],lessons[20].questions[0],lessons[21].questions[0],lessons[23].questions[0]]}
 };
 const tips = [
   'Pour choisir entre « a » et « à », essaie de remplacer « a » par « avait ». Si la phrase fonctionne, c’est le verbe avoir.',
@@ -103,17 +220,17 @@ function saveState(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state))
 function todayKey(date=new Date()){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;}
 function updateStreak(){const today=todayKey();if(state.lastDay===today)return false;const yesterdayDate=new Date();yesterdayDate.setDate(yesterdayDate.getDate()-1);const yesterday=todayKey(yesterdayDate);state.streak=state.lastDay===yesterday?state.streak+1:1;state.lastDay=today;if(!state.activeDays.includes(today))state.activeDays.push(today);state.activeDays=state.activeDays.slice(-60);return true;}
 function updateStats(){
-  $('#xp-count').textContent=`${state.xp} XP`;$('#streak-count').textContent=state.streak;$('#profile-xp').textContent=state.xp;$('#profile-lessons').textContent=state.sessions;$('#profile-streak').textContent=state.streak;
+  $('#xp-count').textContent=`${state.xp} XP`;$('#streak-count').textContent=state.streak;const seriesDetail=$('#home-series-detail');if(seriesDetail)seriesDetail.textContent=`${state.completed.length} étape${state.completed.length>1?'s':''} terminée${state.completed.length>1?'s':''} · ${state.streak} jour${state.streak>1?'s':''} de série`;const seriesProgress=$('#home-series-progress');if(seriesProgress)seriesProgress.style.width=`${Math.round(state.completed.length/lessons.length*100)}%`;$('#profile-xp').textContent=state.xp;$('#profile-lessons').textContent=state.sessions;$('#profile-streak').textContent=state.streak;
   const rank=state.xp>=600?'Plume experte':state.xp>=300?'Plume confirmée':state.xp>=120?'Passionné des mots':'Explorateur des mots';$('#profile-rank').textContent=rank;
   const doneToday=state.lastDay===todayKey();$('#daily-progress-label').textContent=doneToday?'1 / 1 séance terminée':'0 / 1 séance terminée';$('#daily-percent').textContent=doneToday?'100%':'0%';$('#daily-ring').style.background=`conic-gradient(#fff ${doneToday?360:0}deg,rgba(255,255,255,.24) 0deg)`;
   const cats=Object.entries(state.byCategory);$('#skill-stats').innerHTML=cats.map(([name,v])=>{const pct=v.a?Math.round(v.c/v.a*100):0;return `<div class="skill-row"><div class="skill-label"><strong>${name}</strong><span>${v.a?`${pct}% de réussite`:'À découvrir'}</span></div><div class="skill-track"><span style="width:${pct}%"></span></div></div>`;}).join('');
-  const achievements=[['🌱','Premier pas','Terminer une première séance',state.sessions>=1],['✨','10 bonnes réponses','Réussir 10 questions',state.totalCorrect>=10],['📚','Curieux des mots','Terminer 3 séries',state.sessions>=3],['🔥','Régularité','Revenir deux jours de suite',state.streak>=2],['🏅','Explorateur','Débloquer 5 étapes',state.unlocked>=5],['💙','Persévérant','Répondre à 50 questions',state.totalAnswered>=50]];
+  const achievements=[['🌱','Premier pas','Terminer une première séance',state.sessions>=1],['✨','10 bonnes réponses','Réussir 10 questions',state.totalCorrect>=10],['📚','Curieux des mots','Terminer 3 séries',state.sessions>=3],['🔥','Régularité','Revenir deux jours de suite',state.streak>=2],['🏅','Explorateur','Débloquer 5 étapes',state.unlocked>=5],['💙','Persévérant','Répondre à 50 questions',state.totalAnswered>=50],['🔥','Flamme vive','Atteindre 7 jours de série',state.streak>=7],['🌋','Flamme légendaire','Atteindre 50 jours de série',state.streak>=50],['🧠','Conjugueur','Terminer 5 étapes de conjugaison',state.completed.filter(id=>['present-1','present-2','present-irreguliers','imparfait','futur','passe-compose','plus-que-parfait','conditionnel','subjonctif','imperatif'].includes(id)).length>=5],['🧭','Grand explorateur','Débloquer 20 étapes',state.unlocked>=20]];
   $('#achievements').innerHTML=achievements.map(a=>`<div class="achievement ${a[3]?'earned':''}"><span>${a[0]}</span><div><strong>${a[1]}</strong><small>${a[2]}</small></div><b>${a[3]?'✓':'·'}</b></div>`).join('');
   renderHomePath();renderPathOverview();
 }
-function renderHomePath(){const idx=Math.min(state.completed.length,lessons.length-1);const lesson=lessons[idx];$('#home-unit-chip').textContent=`UNITÉ ${lesson.unit}`;$('#home-next-title').textContent=lesson.title;$('#home-next-subtitle').textContent=lesson.subtitle;$('#home-path-progress').style.width=`${Math.round(state.completed.length/lessons.length*100)}%`;$('#home-path-count').textContent=`${state.completed.length} étape${state.completed.length>1?'s':''} terminée${state.completed.length>1?'s':''} sur ${lessons.length}`;}
+function renderHomePath(){const idx=Math.min(state.completed.length,lessons.length-1);const lesson=lessons.find(l=>l.index===undefined&& !state.completed.includes(l.id))||lessons[lessons.length-1];$('#home-unit-chip').textContent=`UNITÉ ${lesson.unit}`;$('#home-next-title').textContent=lesson.title;$('#home-next-subtitle').textContent=lesson.subtitle;$('#home-path-progress').style.width=`${Math.round(state.completed.length/lessons.length*100)}%`;$('#home-path-count').textContent=`${state.completed.length} étape${state.completed.length>1?'s':''} terminée${state.completed.length>1?'s':''} sur ${lessons.length}`;}
 function renderPathOverview(){const count=state.completed.length,pct=Math.round(count/lessons.length*100);$('#path-progress-title').textContent=count===0?'Ton aventure commence':count===lessons.length?'Parcours terminé !':'Tu avances super bien !';$('#path-progress-sub').textContent=`${count} étape${count>1?'s':''} terminée${count>1?'s':''} sur ${lessons.length}`;$('#path-progress-percent').textContent=`${pct}%`;}
-function renderJourney(){const el=$('#journey');const unitNames={1:{title:'Les fondations du français',badge:'🌿 Unité 1',kicker:'MONDE 1'},2:{title:'Prendre confiance',badge:'✨ Unité 2',kicker:'MONDE 2'}};el.innerHTML=[1,2].map(unit=>{const items=lessons.map((lesson,index)=>({...lesson,index})).filter(lesson=>lesson.unit===unit);if(!items.length)return '';const info=unitNames[unit];const nodes=items.map(lesson=>{const done=state.completed.includes(lesson.id);const unlocked=lesson.index<state.unlocked;const current=!done&&unlocked;const cls=done?'done':unlocked?'available':'locked';const action=done?'Rejouer pour gagner en assurance':current?'Continuer cette étape':'Termine les étapes précédentes';return `<button class="journey-stop ${cls} ${current?'current':''}" data-lesson="${lesson.id}" ${unlocked?'':'disabled'} type="button"><span class="stop-node">${done?'✓':unlocked?lesson.icon:'🔒'}</span><span class="stop-copy"><strong>${lesson.index+1}. ${lesson.title}</strong><small>${lesson.subtitle}</small><em>${action}</em>${done?'<span class="stop-stars">★ ★ ★</span>':''}</span></button>`;}).join('');return `<section class="unit-block"><div class="unit-title-row"><div><span class="unit-kicker">${info.kicker}</span><h2>${info.title}</h2></div><span class="unit-badge">${info.badge}</span></div><div class="journey-map">${nodes}</div></section>`;}).join('');el.querySelectorAll('[data-lesson]').forEach(button=>button.addEventListener('click',()=>startLesson(button.dataset.lesson)));renderPathOverview();}
+function renderJourney(){const el=$('#journey');const unitNames={1:{title:'Les fondations du français',badge:'🌿 Unité 1'},2:{title:'Prendre confiance',badge:'✨ Unité 2'},3:{title:'Le présent et ses secrets',badge:'✍️ Unité 3'},4:{title:'Raconter au passé et au futur',badge:'⏳ Unité 4'},5:{title:'Les temps composés',badge:'📚 Unité 5'},6:{title:'Nuances et intentions',badge:'💭 Unité 6'},7:{title:'Les formes du verbe',badge:'📣 Unité 7'},8:{title:'Construire des phrases justes',badge:'🔗 Unité 8'},9:{title:'Enrichir ses phrases',badge:'🪄 Unité 9'},10:{title:'Préciser sa pensée',badge:'🧭 Unité 10'}};const units=[...new Set(lessons.map(l=>l.unit))].sort((a,b)=>a-b);el.innerHTML=units.map(unit=>{const items=lessons.map((lesson,index)=>({...lesson,index})).filter(lesson=>lesson.unit===unit);if(!items.length)return '';const info=unitNames[unit]||{title:'Approfondir le français',badge:'🌟 Unité '+unit};const nodes=items.map(lesson=>{const done=state.completed.includes(lesson.id);const unlocked=lesson.index<state.unlocked;const current=!done&&unlocked;const cls=done?'done':unlocked?'available':'locked';const action=done?'Rejouer pour gagner en assurance':current?'Continuer cette étape':'Termine les étapes précédentes';return `<button class="journey-stop ${cls} ${current?'current':''}" data-lesson="${lesson.id}" ${unlocked?'':'disabled'} type="button"><span class="stop-node">${done?'✓':unlocked?lesson.icon:'🔒'}</span><span class="stop-copy"><strong>${lesson.index+1}. ${lesson.title}</strong><small>${lesson.subtitle}</small><em>${action}</em>${done?'<span class="stop-stars">★ ★ ★</span>':''}</span></button>`;}).join('');return `<section class="unit-block"><div class="unit-title-row"><div><span class="unit-kicker">${info.kicker||'MONDE '+unit}</span><h2>${info.title}</h2></div><span class="unit-badge">${info.badge}</span></div><div class="journey-map">${nodes}</div></section>`;}).join('');el.querySelectorAll('[data-lesson]').forEach(button=>button.addEventListener('click',()=>startLesson(button.dataset.lesson)));renderPathOverview();}
 function renderAll(){renderJourney();renderHomePath();updateStats();}
 function showScreen(name){const valid=['accueil','parcours','defis','profil','flammes','lesson','result'];if(!valid.includes(name))name='accueil';document.querySelectorAll('.screen').forEach(screen=>screen.classList.toggle('active',screen.id===`screen-${name}`));$('#bottom-nav').style.display=['lesson','result','flammes'].includes(name)?'none':'flex';document.querySelectorAll('.nav-item').forEach(button=>button.classList.toggle('active',button.dataset.nav===name));window.scrollTo({top:0,behavior:'smooth'});}
 function startLesson(id){const lesson=lessons.find(item=>item.id===id);if(!lesson)return;const index=lessons.indexOf(lesson);if(index>=state.unlocked){toast('Termine les étapes précédentes pour débloquer celle-ci.');return;}currentId=id;currentSet={title:lesson.title,subtitle:lesson.subtitle,questions:lesson.questions};sessionSource='parcours';beginSession();}
@@ -137,7 +254,7 @@ function bindEvents(){
   $('#check-answer').addEventListener('click',checkAnswer);$('#next-question').addEventListener('click',nextQuestion);
   $('#exit-lesson').addEventListener('click',()=>showScreen(sessionSource));
   $('#home-challenge').addEventListener('click',()=>startChallenge('daily'));$('#daily-challenge').addEventListener('click',()=>startChallenge('daily'));
-  $('#challenge-orthographe').addEventListener('click',()=>startChallenge('radar'));$('#challenge-grammar').addEventListener('click',()=>startChallenge('grammar'));$('#challenge-verbs').addEventListener('click',()=>startChallenge('verbs'));
+  $('#challenge-orthographe').addEventListener('click',()=>startChallenge('radar'));$('#challenge-grammar').addEventListener('click',()=>startChallenge('grammar'));$('#challenge-verbs').addEventListener('click',()=>startChallenge('verbs'));$('#challenge-times').addEventListener('click',()=>startChallenge('mastery'));$('#challenge-grammar-plus').addEventListener('click',()=>startChallenge('grammarPlus'));
   $('#result-home').addEventListener('click',()=>showScreen('accueil'));
   $('#retry-lesson').addEventListener('click',()=>{if(currentId.startsWith('challenge'))startChallenge(currentId.replace('challenge-',''));else startLesson(currentId);});
   $('#reset-progress').addEventListener('click',()=>{if(confirm('Réinitialiser toute ta progression Pluméo sur cet appareil ?')){state=freshState();saveState();renderAll();toast('Progression réinitialisée.');}});
