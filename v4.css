@@ -183,3 +183,25 @@
 }
 #xp-shop-button strong{font-size:12px!important}
 #xp-shop-button span{font-size:14px!important}
+
+/* V6 — accessoires proportionnés et effets de flamme réellement désactivables */
+#screen-boutique .mascot-preview .mascot-overlays span{line-height:1;transform-origin:center}
+#screen-boutique .mascot-preview .overlay-tête{font-size:clamp(36px,10vw,48px)}
+#screen-boutique .mascot-preview .overlay-yeux{font-size:clamp(27px,7vw,34px)}
+#screen-boutique .mascot-preview .overlay-cou{font-size:clamp(32px,8vw,40px)}
+#screen-boutique .mascot-preview .overlay-spécial{font-size:clamp(29px,7.5vw,37px)}
+#screen-boutique .mascot-preview .overlay-tête[data-item="cap"]{font-size:clamp(43px,12vw,54px);transform:translate(-5%,-12%) rotate(-7deg)}
+#screen-boutique .mascot-preview .overlay-tête[data-item="crown"]{font-size:clamp(40px,11vw,50px);transform:translate(-3%,-13%)}
+#screen-boutique .mascot-preview .overlay-tête[data-item="beret"]{font-size:clamp(39px,10vw,48px);transform:translate(-5%,-9%) rotate(-12deg)}
+#screen-boutique .mascot-preview .overlay-tête[data-item="partyhat"],#screen-boutique .mascot-preview .overlay-tête[data-item="wizard"]{font-size:clamp(40px,11vw,50px);transform:translate(-4%,-15%)}
+#screen-boutique .mascot-preview[data-mascot="0"] .overlay-tête{left:41%;top:1%}
+#screen-boutique .mascot-preview[data-mascot="1"] .overlay-tête{left:48%;top:1%}
+#screen-boutique .mascot-stage[data-flame-mode="true"][data-flame="1"]:after,
+#screen-boutique .mascot-stage[data-flame-mode="true"][data-flame="2"]:after,
+#screen-boutique .mascot-stage[data-flame-mode="true"][data-flame="3"]:after{content:"";position:absolute;inset:10px 12%;border-radius:48%;pointer-events:none;z-index:0;animation:mascotFlame 2.4s ease-in-out infinite}
+#screen-boutique .mascot-stage[data-flame-mode="false"]:after{content:none!important}
+.daily-reminder-card{margin:18px 0;padding:16px;border:1px solid #e5edf7;border-radius:18px;background:#fff}
+.daily-reminder-card strong{display:block;font-size:14px;color:#203654}
+.daily-reminder-card p{margin:6px 0 11px;font-size:12px;color:#718096;line-height:1.45}
+.daily-reminder-card button{border:0;border-radius:12px;padding:11px 14px;background:#2768d7;color:#fff;font:inherit;font-size:12px;font-weight:800}
+#daily-reminder-status{display:block;margin-top:8px;color:#6b7d94;font-size:11px;line-height:1.4}
