@@ -64,7 +64,7 @@ const lessons = [
     {type:'Orthographe',q:'Complète : « Elle ___ partie tôt. »',a:['est','et','ait'],correct:0,why:'« Est » est l’auxiliaire être : elle est partie.'},
     {type:'Grammaire',q:'Dans « Les enfants jouent dehors », quel est le complément de lieu ?',a:['Les enfants','jouent','dehors'],correct:2,why:'« Dehors » indique où se déroule l’action.'},
     {type:'Conjugaison',q:'Si j’avais le temps, je ___ davantage.',a:['lis','lirais','lirai'],correct:1,why:'Après « si j’avais », la conséquence s’exprime ici au conditionnel : je lirais.'}
-  ]}
+  ]},
 
   {id:'present-1',title:'Le présent du 1er groupe',unit:3,subtitle:'Les verbes en -er à toutes les personnes',icon:'✍️',questions:[
     {type:'Conjugaison',q:'Nous ___ une histoire.',a:['racontons','racontez','racontent'],correct:0,why:'Avec « nous », les verbes en -er prennent -ons : nous racontons.'},
