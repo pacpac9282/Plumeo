@@ -7,7 +7,8 @@ const lessons = [
     {type:'Orthographe',q:'Quelle phrase est correctement écrite ?',a:['Les enfant jouent.','Les enfants jouent.','Les enfants joues.'],correct:1,why:'« Enfants » prend un s au pluriel et « jouent » s’accorde avec le sujet.'},
     {type:'Conjugaison',q:'Hier, nous ___ au parc.',a:['allons','irons','sommes allés'],correct:2,why:'« Hier » situe l’action dans le passé : « nous sommes allés ».'},
     {type:'Orthographe',q:'Complète : « Elle ___ un joli cahier. »',a:['à','a'],correct:1,why:'On peut remplacer « a » par « avait » : elle avait un joli cahier.'},
-    {type:'Grammaire',q:'Dans « Le chien aboie », quel est le verbe ?',a:['Le','chien','aboie'],correct:2,why:'« Aboie » exprime l’action : c’est le verbe conjugué.'}
+    {type:'Grammaire',q:'Dans « Le chien aboie », quel est le verbe ?',a:['Le','chien','aboie'],correct:2,why:'« Aboie » exprime l’action : c’est le verbe conjugué.'},
+    {type:"Grammaire",q:"Dans « Ma sœur prépare un gâteau », quel est le sujet ?",a:["Ma sœur","prépare","un gâteau"],correct:0,why:"C’est « ma sœur » qui réalise l’action : c’est le sujet."}
   ]},
   {id:'homophones',title:'Les mots qui se ressemblent',unit:1,subtitle:'A/à, son/sont, et/est',icon:'Aa',questions:[
     {type:'Orthographe',q:'Il ___ parti avant la fin.',a:['est','et'],correct:0,why:'On peut remplacer « est » par « était » : il était parti.'},
@@ -15,7 +16,8 @@ const lessons = [
     {type:'Grammaire',q:'Dans « Paul et Léa arrivent », quel mot relie les deux prénoms ?',a:['Paul','et','arrivent'],correct:1,why:'« Et » est une conjonction de coordination : il relie deux éléments.'},
     {type:'Conjugaison',q:'Complète : « Tu ___ raison. »',a:['à','as','a'],correct:1,why:'Avec « tu », le verbe avoir au présent s’écrit « as ».'},
     {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Ils sont en avance.','Ils son en avance.','Ils sonts en avance.'],correct:0,why:'« Sont » est le verbe être au présent, à la troisième personne du pluriel.'},
-    {type:'Orthographe',q:'Je vais ___ la piscine.',a:['a','à'],correct:1,why:'Ici, « à » est une préposition. On ne peut pas le remplacer par « avait ».'}
+    {type:'Orthographe',q:'Je vais ___ la piscine.',a:['a','à'],correct:1,why:'Ici, « à » est une préposition. On ne peut pas le remplacer par « avait ».'},
+    {type:"Orthographe",q:"Complète : « Les enfants ___ déjà prêts. »",a:["son","sont","sonts"],correct:1,why:"« Sont » est le verbe être ; on peut dire « étaient déjà prêts »."}
   ]},
   {id:'accords',title:'Les accords essentiels',unit:1,subtitle:'Le féminin, le pluriel et les adjectifs',icon:'✿',questions:[
     {type:'Orthographe',q:'Les fleurs sont ___ .',a:['joli','jolies','jolis'],correct:1,why:'« Fleurs » est féminin pluriel : l’adjectif s’accorde au féminin pluriel.'},
@@ -23,7 +25,8 @@ const lessons = [
     {type:'Orthographe',q:'Quel est le pluriel de « un journal » ?',a:['des journals','des journaux','des journales'],correct:1,why:'La plupart des noms en -al font leur pluriel en -aux : un journal, des journaux.'},
     {type:'Conjugaison',q:'Les élèves ___ leur leçon.',a:['apprend','apprennent','apprends'],correct:1,why:'Le sujet « les élèves » est à la troisième personne du pluriel : ils apprennent.'},
     {type:'Orthographe',q:'Choisis la bonne phrase.',a:['Des robes bleu.','Des robe bleues.','Des robes bleues.'],correct:2,why:'« Robes » est féminin pluriel : le nom et l’adjectif prennent la marque du pluriel.'},
-    {type:'Grammaire',q:'Dans « Le petit chat dort », quel mot est l’adjectif ?',a:['chat','petit','dort'],correct:1,why:'« Petit » précise le nom « chat » : c’est un adjectif qualificatif.'}
+    {type:'Grammaire',q:'Dans « Le petit chat dort », quel mot est l’adjectif ?',a:['chat','petit','dort'],correct:1,why:'« Petit » précise le nom « chat » : c’est un adjectif qualificatif.'},
+    {type:"Orthographe",q:"Choisis la bonne phrase.",a:["Des maisons anciennes","Des maison anciennes","Des maisons ancien"],correct:0,why:"« Maisons » est féminin pluriel : « anciennes » prend aussi les marques du féminin et du pluriel."}
   ]},
   {id:'verbes',title:'Les verbes au quotidien',unit:1,subtitle:'Infinitif, présent et passé',icon:'↗',questions:[
     {type:'Conjugaison',q:'Demain, je ___ mes grands-parents.',a:['visite','visiterai','visitais'],correct:1,why:'« Demain » indique le futur : « je visiterai ».'},
@@ -31,7 +34,8 @@ const lessons = [
     {type:'Conjugaison',q:'Vous ___ très bien cette règle.',a:['comprenez','comprend','comprends'],correct:0,why:'Avec « vous », le verbe comprendre au présent s’écrit « comprenez ».'},
     {type:'Orthographe',q:'J’ai ___ mon sac près de la porte.',a:['posé','poser','posez'],correct:0,why:'Après l’auxiliaire « ai », on utilise ici le participe passé : posé.'},
     {type:'Conjugaison',q:'Quand j’étais petit, je ___ souvent ici.',a:['jouerai','joue','jouais'],correct:2,why:'L’imparfait exprime ici une habitude passée : je jouais.'},
-    {type:'Grammaire',q:'Dans « Nous lisons un roman », quel est le verbe ?',a:['Nous','lisons','roman'],correct:1,why:'« Lisons » exprime l’action : c’est le verbe conjugué.'}
+    {type:'Grammaire',q:'Dans « Nous lisons un roman », quel est le verbe ?',a:['Nous','lisons','roman'],correct:1,why:'« Lisons » exprime l’action : c’est le verbe conjugué.'},
+    {type:"Conjugaison",q:"Ce soir, elles ___ un film.",a:["regardaient","regarderont","regardent hier"],correct:1,why:"« Ce soir » annonce ici une action à venir : le futur « regarderont »."}
   ]},
   {id:'terminaisons',title:'Les terminaisons en action',unit:2,subtitle:'Choisir entre infinitif et participe passé',icon:'✍️',questions:[
     {type:'Orthographe',q:'Elle préfère ___ tôt.',a:['rentrer','rentré','rentrait'],correct:0,why:'Après « préfère », on utilise l’infinitif : rentrer.'},
@@ -39,7 +43,8 @@ const lessons = [
     {type:'Grammaire',q:'Dans « Nous voulons partir », quel mot est à l’infinitif ?',a:['Nous','voulons','partir'],correct:2,why:'« Partir » est à l’infinitif : il n’est pas conjugué.'},
     {type:'Orthographe',q:'Ils ont ___ la porte.',a:['fermer','fermé','fermez'],correct:1,why:'Avec l’auxiliaire « ont », on emploie le participe passé : fermé.'},
     {type:'Conjugaison',q:'Tu dois ___ tes affaires.',a:['préparé','préparer','prépares'],correct:1,why:'Après « dois », le verbe suivant est à l’infinitif : préparer.'},
-    {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Elle a oublier.','Elle à oublié.','Elle a oublié.'],correct:2,why:'« A » est le verbe avoir et « oublié » est le participe passé.'}
+    {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Elle a oublier.','Elle à oublié.','Elle a oublié.'],correct:2,why:'« A » est le verbe avoir et « oublié » est le participe passé.'},
+    {type:"Orthographe",q:"Il a oublié de ___ la lumière.",a:["éteindre","éteint","éteins"],correct:0,why:"Après « oublier de », le verbe reste à l’infinitif : éteindre."}
   ]},
   {id:'phrase',title:'La phrase bien construite',unit:2,subtitle:'Sujet, verbe et compléments',icon:'💬',questions:[
     {type:'Grammaire',q:'Dans « Demain, les élèves visiteront le musée », quel est le sujet ?',a:['Demain','les élèves','le musée'],correct:1,why:'Ce sont « les élèves » qui réalisent l’action de visiter.'},
@@ -47,7 +52,8 @@ const lessons = [
     {type:'Orthographe',q:'Quelle phrase est correctement ponctuée ?',a:['Bonjour comment vas-tu ?','Bonjour, comment vas-tu ?','Bonjour comment, vas-tu ?'],correct:1,why:'La virgule marque une petite pause après « Bonjour ».'},
     {type:'Conjugaison',q:'Les enfants ___ dans la cour.',a:['joue','jouent','joues'],correct:1,why:'Le sujet « les enfants » est pluriel : ils jouent.'},
     {type:'Grammaire',q:'Dans « une très jolie fleur », quel mot est un adverbe ?',a:['très','jolie','fleur'],correct:0,why:'« Très » modifie l’adjectif « jolie » : c’est un adverbe.'},
-    {type:'Orthographe',q:'Choisis la bonne phrase.',a:['Les élèves écoute.','Les élèves écoutent.','Les élèves écoutes.'],correct:1,why:'Le verbe s’accorde avec le sujet pluriel : les élèves écoutent.'}
+    {type:'Orthographe',q:'Choisis la bonne phrase.',a:['Les élèves écoute.','Les élèves écoutent.','Les élèves écoutes.'],correct:1,why:'Le verbe s’accorde avec le sujet pluriel : les élèves écoutent.'},
+    {type:"Grammaire",q:"Dans « Le matin, Lina prend le bus », quel groupe indique le moment ?",a:["Le matin","Lina","le bus"],correct:0,why:"« Le matin » indique quand l’action se déroule : c’est un complément circonstanciel de temps."}
   ]},
   {id:'temps',title:'Voyager dans les temps',unit:2,subtitle:'Présent, futur et imparfait',icon:'⏳',questions:[
     {type:'Conjugaison',q:'Hier, elle ___ un gâteau.',a:['prépare','préparera','préparait'],correct:2,why:'« Hier » et le contexte d’une action passée peuvent appeler l’imparfait : préparait.'},
@@ -55,7 +61,8 @@ const lessons = [
     {type:'Orthographe',q:'Quelle forme est correcte ?',a:['Ils finissent leur travail.','Ils finisses leur travail.','Ils finissentent leur travail.'],correct:0,why:'Au présent, « ils » prend la terminaison -issent pour finir.'},
     {type:'Grammaire',q:'Quel mot indique le futur dans cette phrase : « Bientôt, nous partirons » ?',a:['nous','bientôt','partirons'],correct:1,why:'« Bientôt » est un indicateur temporel qui annonce une action à venir.'},
     {type:'Conjugaison',q:'Quand nous étions petits, nous ___ souvent ici.',a:['venons','viendrons','venions'],correct:2,why:'L’imparfait exprime une habitude dans le passé : nous venions.'},
-    {type:'Orthographe',q:'Complète : « Vous avez ___ la réponse. »',a:['trouver','trouvé','trouvez'],correct:1,why:'Après « avez », le participe passé est « trouvé ».'}
+    {type:'Orthographe',q:'Complète : « Vous avez ___ la réponse. »',a:['trouver','trouvé','trouvez'],correct:1,why:'Après « avez », le participe passé est « trouvé ».'},
+    {type:"Conjugaison",q:"Quand tu ___ plus jeune, tu venais ici.",a:["es","étais","seras"],correct:1,why:"La phrase décrit une situation passée : « étais » est à l’imparfait."}
   ]},
   {id:'melange',title:'Le grand mélange',unit:2,subtitle:'Toutes les notions réunies',icon:'🏅',questions:[
     {type:'Orthographe',q:'Quelle phrase est correcte ?',a:['Leurs amis arrivent.','Leur amis arrivent.','Leurs amis arrive.'],correct:0,why:'« Leurs » s’accorde avec le nom pluriel « amis », et « arrivent » avec le sujet pluriel.'},
@@ -63,7 +70,8 @@ const lessons = [
     {type:'Conjugaison',q:'Nous ___ bientôt la réponse.',a:['connaîtrons','connaissions','connaît'],correct:0,why:'« Bientôt » annonce le futur : nous connaîtrons.'},
     {type:'Orthographe',q:'Complète : « Elle ___ partie tôt. »',a:['est','et','ait'],correct:0,why:'« Est » est l’auxiliaire être : elle est partie.'},
     {type:'Grammaire',q:'Dans « Les enfants jouent dehors », quel est le complément de lieu ?',a:['Les enfants','jouent','dehors'],correct:2,why:'« Dehors » indique où se déroule l’action.'},
-    {type:'Conjugaison',q:'Si j’avais le temps, je ___ davantage.',a:['lis','lirais','lirai'],correct:1,why:'Après « si j’avais », la conséquence s’exprime ici au conditionnel : je lirais.'}
+    {type:'Conjugaison',q:'Tous les soirs, nous ___ quelques pages.',a:['lisons','lirons','lisions demain'],correct:0,why:'« Tous les soirs » exprime ici une habitude actuelle : « nous lisons » est au présent.'},
+    {type:"Orthographe",q:"Quelle phrase est correctement accordée ?",a:["Les petites filles sont arrivées.","Les petites filles sont arrivé.","Les petites filles est arrivées."],correct:0,why:"Avec « être », le participe passé s’accorde avec le sujet féminin pluriel : arrivées."}
   ]},
 
   {id:'present-1',title:'Le présent du 1er groupe',unit:3,subtitle:'Les verbes en -er à toutes les personnes',icon:'✍️',questions:[
@@ -71,154 +79,176 @@ const lessons = [
     {type:'Conjugaison',q:'Tu ___ très vite.',a:['parle','parles','parlent'],correct:1,why:'Avec « tu », la terminaison du présent est -es : tu parles.'},
     {type:'Conjugaison',q:'Elles ___ dans la cour.',a:['joue','joues','jouent'],correct:2,why:'Avec « elles », on écrit -ent : elles jouent.'},
     {type:'Conjugaison',q:'Je ___ mes devoirs.',a:['termine','termines','terminent'],correct:0,why:'Avec « je », on écrit généralement -e pour les verbes en -er.'},
-    {type:'Conjugaison',q:'Vous ___ la réponse.',a:['trouve','trouvez','trouvent'],correct:1,why:'Avec « vous », la terminaison est -ez : vous trouvez.'}
+    {type:'Conjugaison',q:'Vous ___ la réponse.',a:['trouve','trouvez','trouvent'],correct:1,why:'Avec « vous », la terminaison est -ez : vous trouvez.'},
+    {type:"Conjugaison",q:"Chaque matin, nous ___ le journal.",a:["lisons","lisez","lisent"],correct:0,why:"Le verbe lire au présent avec « nous » se conjugue « nous lisons »."}
   ]},
   {id:'present-2',title:'Le présent des verbes en -ir',unit:3,subtitle:'Réussir, choisir, grandir et leurs terminaisons',icon:'🌱',questions:[
     {type:'Conjugaison',q:'Je ___ mon exercice.',a:['réussis','réussit','réussissons'],correct:0,why:'Réussir au présent : je réussis.'},
     {type:'Conjugaison',q:'Nous ___ notre chemin.',a:['choisissez','choisissons','choisissent'],correct:1,why:'Avec « nous », réussir et choisir prennent -issons.'},
     {type:'Conjugaison',q:'Ils ___ rapidement.',a:['grandit','grandissent','grandissons'],correct:1,why:'Avec « ils », grandir s’écrit grandissent.'},
     {type:'Conjugaison',q:'Tu ___ de jour en jour.',a:['maigris','maigrit','maigrissent'],correct:0,why:'Avec « tu », la terminaison est -is.'},
-    {type:'Conjugaison',q:'Elle ___ une couleur.',a:['choisissent','choisis','choisit'],correct:2,why:'Avec « elle », choisir s’écrit choisit.'}
+    {type:'Conjugaison',q:'Elle ___ une couleur.',a:['choisissent','choisis','choisit'],correct:2,why:'Avec « elle », choisir s’écrit choisit.'},
+    {type:"Conjugaison",q:"Vous ___ vos affaires avant de partir.",a:["finissez","finissiez","finissent"],correct:0,why:"Avec « vous », finir au présent prend la terminaison -issez."}
   ]},
   {id:'present-irreguliers',title:'Être, avoir, aller et faire',unit:3,subtitle:'Les quatre verbes indispensables au présent',icon:'⭐',questions:[
     {type:'Conjugaison',q:'Vous ___ prêts ?',a:['êtes','sommes','sont'],correct:0,why:'Être au présent : vous êtes.'},
     {type:'Conjugaison',q:'Nous ___ deux stylos.',a:['avez','avons','ont'],correct:1,why:'Avoir au présent : nous avons.'},
     {type:'Conjugaison',q:'Elles ___ au cinéma.',a:['va','allez','vont'],correct:2,why:'Aller au présent : elles vont.'},
     {type:'Conjugaison',q:'Tu ___ un dessin.',a:['fais','fait','faisons'],correct:0,why:'Faire au présent : tu fais.'},
-    {type:'Conjugaison',q:'Je ___ en avance.',a:['es','suis','est'],correct:1,why:'Être au présent : je suis.'}
+    {type:'Conjugaison',q:'Je ___ en avance.',a:['es','suis','est'],correct:1,why:'Être au présent : je suis.'},
+    {type:"Conjugaison",q:"Ils ___ leurs devoirs après le goûter.",a:["fait","faisons","font"],correct:2,why:"Faire au présent avec « ils » donne « ils font »."}
   ]},
   {id:'imparfait',title:'L’imparfait',unit:4,subtitle:'Décrire le passé et raconter les habitudes',icon:'🕰️',questions:[
     {type:'Conjugaison',q:'Quand j’étais petit, je ___ souvent ici.',a:['joue','jouais','jouerai'],correct:1,why:'L’imparfait décrit une habitude passée : je jouais.'},
     {type:'Conjugaison',q:'Nous ___ toujours ensemble.',a:['mangions','mangeons','mangerons'],correct:0,why:'À l’imparfait, manger avec nous donne mangions.'},
     {type:'Conjugaison',q:'Vous ___ très vite.',a:['courrez','couriez','courez'],correct:1,why:'Courir à l’imparfait : vous couriez.'},
     {type:'Conjugaison',q:'Elle ___ un livre chaque soir.',a:['lisait','lira','lit'],correct:0,why:'Lire à l’imparfait : elle lisait.'},
-    {type:'Conjugaison',q:'Ils ___ souvent la mer.',a:['voient','verront','voyaient'],correct:2,why:'Voir à l’imparfait : ils voyaient.'}
+    {type:'Conjugaison',q:'Ils ___ souvent la mer.',a:['voient','verront','voyaient'],correct:2,why:'Voir à l’imparfait : ils voyaient.'},
+    {type:"Conjugaison",q:"Autrefois, les voyageurs ___ à cheval.",a:["voyagent","voyageront","voyageaient"],correct:2,why:"« Autrefois » situe l’habitude dans le passé : « voyageaient » est à l’imparfait."}
   ]},
   {id:'futur',title:'Le futur simple',unit:4,subtitle:'Parler de ce qui arrivera demain',icon:'🚀',questions:[
     {type:'Conjugaison',q:'Demain, je ___ mes amis.',a:['retrouve','retrouverai','retrouvais'],correct:1,why:'Le futur simple de retrouver avec je est retrouverai.'},
     {type:'Conjugaison',q:'Nous ___ bientôt.',a:['partirons','partions','partons'],correct:0,why:'Partir au futur : nous partirons.'},
     {type:'Conjugaison',q:'Tu ___ la réponse.',a:['sauras','savais','sais'],correct:0,why:'Savoir au futur : tu sauras.'},
     {type:'Conjugaison',q:'Elles ___ à huit heures.',a:['arrivaient','arriveront','arrivent'],correct:1,why:'Arriver au futur : elles arriveront.'},
-    {type:'Conjugaison',q:'Vous ___ le train.',a:['prendrez','preniez','prenez'],correct:0,why:'Prendre au futur : vous prendrez.'}
+    {type:'Conjugaison',q:'Vous ___ le train.',a:['prendrez','preniez','prenez'],correct:0,why:'Prendre au futur : vous prendrez.'},
+    {type:"Conjugaison",q:"Quand tu seras grand, tu ___ choisir ton métier.",a:["pourras","pouvais","peux"],correct:0,why:"Le futur simple de pouvoir avec « tu » est « tu pourras »."}
   ]},
   {id:'passe-compose',title:'Le passé composé',unit:5,subtitle:'Auxiliaire et participe passé',icon:'📚',questions:[
     {type:'Conjugaison',q:'Hier, nous ___ un film.',a:['avons regardé','sommes regarder','regardions'],correct:0,why:'Le passé composé de regarder se forme avec avoir + regardé.'},
     {type:'Conjugaison',q:'Elle ___ tôt.',a:['a arrivé','est arrivée','est arriver'],correct:1,why:'Arriver se conjugue avec être ; le participe passé s’accorde avec elle.'},
     {type:'Conjugaison',q:'Ils ___ leurs affaires.',a:['ont préparé','sont préparer','ont préparés'],correct:0,why:'Préparer se conjugue ici avec avoir : ils ont préparé.'},
     {type:'Conjugaison',q:'Tu ___ ton sac ?',a:['as perdu','es perdu','a perdu'],correct:0,why:'Perdre se conjugue avec avoir : tu as perdu.'},
-    {type:'Conjugaison',q:'Elles ___ à midi.',a:['sont parties','ont parti','sont parti'],correct:0,why:'Partir se conjugue avec être et s’accorde au féminin pluriel.'}
+    {type:'Conjugaison',q:'Elles ___ à midi.',a:['sont parties','ont parti','sont parti'],correct:0,why:'Partir se conjugue avec être et s’accorde au féminin pluriel.'},
+    {type:"Conjugaison",q:"Mes cousines ___ hier soir.",a:["sont arrivées","ont arrivé","sont arriver"],correct:0,why:"Arriver se conjugue avec être au passé composé ; le participe passé s’accorde avec « mes cousines »."}
   ]},
   {id:'plus-que-parfait',title:'Le plus-que-parfait',unit:5,subtitle:'Une action déjà terminée dans le passé',icon:'⌛',questions:[
     {type:'Conjugaison',q:'Quand je suis arrivé, il ___ déjà.',a:['partait','était parti','partira'],correct:1,why:'Le plus-que-parfait exprime une action antérieure : était parti.'},
     {type:'Conjugaison',q:'Nous ___ avant la pluie.',a:['avions terminé','avons terminer','terminerons'],correct:0,why:'Avoir à l’imparfait + participe passé : avions terminé.'},
     {type:'Conjugaison',q:'Elle ___ son repas.',a:['avait fini','aura fini','a finir'],correct:0,why:'Le plus-que-parfait de finir : elle avait fini.'},
     {type:'Conjugaison',q:'Ils ___ la consigne.',a:['avaient compris','ont comprendre','comprendront'],correct:0,why:'Comprendre au plus-que-parfait : ils avaient compris.'},
-    {type:'Conjugaison',q:'Tu ___ avant moi.',a:['étais arrivé','es arriver','seras arrivé'],correct:0,why:'Arriver avec être à l’imparfait + participe passé : tu étais arrivé.'}
+    {type:'Conjugaison',q:'Tu ___ avant moi.',a:['étais arrivé','es arriver','seras arrivé'],correct:0,why:'Arriver avec être à l’imparfait + participe passé : tu étais arrivé.'},
+    {type:"Conjugaison",q:"Elle a retrouvé le livre qu’elle ___ la veille.",a:["avait perdu","a perdu","perdra"],correct:0,why:"La perte a eu lieu avant les retrouvailles : le plus-que-parfait « avait perdu » convient."}
   ]},
   {id:'conditionnel',title:'Le conditionnel présent',unit:6,subtitle:'Exprimer un souhait ou une possibilité',icon:'💭',questions:[
     {type:'Conjugaison',q:'À ta place, je ___ plus tôt.',a:['partirai','partais','partirais'],correct:2,why:'Le conditionnel exprime ici un conseil : je partirais.'},
     {type:'Conjugaison',q:'Nous ___ bien vous aider.',a:['voudrions','voulons','voudrons'],correct:0,why:'Vouloir au conditionnel avec nous : nous voudrions.'},
     {type:'Conjugaison',q:'Elle ___ voyager.',a:['aimerait','aimera','aimait'],correct:0,why:'Aimer au conditionnel avec elle : aimerait.'},
     {type:'Conjugaison',q:'Vous ___ venir demain ?',a:['pourriez','pouvez','pourrez'],correct:0,why:'Le conditionnel rend la demande plus polie : pourriez-vous.'},
-    {type:'Conjugaison',q:'Ils ___ rester.',a:['peuvent','pourraient','pourront'],correct:1,why:'Pouvoir au conditionnel avec ils : pourraient.'}
+    {type:'Conjugaison',q:'Ils ___ rester.',a:['peuvent','pourraient','pourront'],correct:1,why:'Pouvoir au conditionnel avec ils : pourraient.'},
+    {type:"Conjugaison",q:"Si nous avions une carte, nous ___ le chemin.",a:["trouverons","trouverions","trouvions"],correct:1,why:"Dans cette hypothèse, « si » est suivi de l’imparfait et la conséquence se met au conditionnel présent."}
   ]},
   {id:'subjonctif',title:'Le subjonctif présent',unit:6,subtitle:'Après il faut que, bien que et pour que',icon:'🌟',questions:[
     {type:'Conjugaison',q:'Il faut que tu ___ attentif.',a:['es','sois','seras'],correct:1,why:'Après « il faut que », on emploie le subjonctif : que tu sois.'},
     {type:'Conjugaison',q:'Je veux qu’elle ___ avec nous.',a:['vient','vienne','viendra'],correct:1,why:'Venir au subjonctif : qu’elle vienne.'},
     {type:'Conjugaison',q:'Bien que nous ___ fatigués, nous continuons.',a:['sommes','soyons','serons'],correct:1,why:'Être au subjonctif avec nous : soyons.'},
     {type:'Conjugaison',q:'Il faut que vous ___ la vérité.',a:['dites','disiez','direz'],correct:1,why:'Dire au subjonctif avec vous : disiez.'},
-    {type:'Conjugaison',q:'Pour qu’ils ___ réussir, aidons-les.',a:['peuvent','pourront','puissent'],correct:2,why:'Pouvoir au subjonctif avec ils : puissent.'}
+    {type:'Conjugaison',q:'Pour qu’ils ___ réussir, aidons-les.',a:['peuvent','pourront','puissent'],correct:2,why:'Pouvoir au subjonctif avec ils : puissent.'},
+    {type:"Conjugaison",q:"Je doute qu’il ___ la bonne réponse.",a:["connaît","connaisse","connaîtra"],correct:1,why:"Le doute appelle ici le subjonctif : « qu’il connaisse »."}
   ]},
   {id:'imperatif',title:'L’impératif',unit:7,subtitle:'Donner un conseil, un ordre ou une consigne',icon:'📣',questions:[
     {type:'Conjugaison',q:'___ la porte, s’il te plaît.',a:['Ferme','Fermes','Fermer'],correct:0,why:'À l’impératif, ferme ne prend pas de s avec tu pour les verbes en -er.'},
     {type:'Conjugaison',q:'___ attentifs !',a:['Soyez','Êtes','Être'],correct:0,why:'L’impératif de être avec vous est soyez.'},
     {type:'Conjugaison',q:'___ confiance en toi.',a:['Aies','Aie','As'],correct:1,why:'L’impératif de avoir avec tu est aie.'},
     {type:'Conjugaison',q:'___ doucement.',a:['Parles','Parle','Parler'],correct:1,why:'L’impératif de parler avec tu est parle.'},
-    {type:'Conjugaison',q:'___ vos cahiers.',a:['Ouvrez','Ouvrent','Ouvrir'],correct:0,why:'L’impératif de ouvrir avec vous est ouvrez.'}
+    {type:'Conjugaison',q:'___ vos cahiers.',a:['Ouvrez','Ouvrent','Ouvrir'],correct:0,why:'L’impératif de ouvrir avec vous est ouvrez.'},
+    {type:"Conjugaison",q:"___ patience, nous allons trouver !",a:["Ayez","Avez","Avoir"],correct:0,why:"L’impératif du verbe avoir avec vous est « ayez »."}
   ]},
   {id:'accord-participe',title:'L’accord du participe passé',unit:7,subtitle:'Accorder avec être et repérer le COD',icon:'🔎',questions:[
     {type:'Orthographe',q:'Elles sont ___ tôt.',a:['arrivé','arrivées','arrivés'],correct:1,why:'Avec être, le participe passé s’accorde avec le sujet : féminin pluriel.'},
     {type:'Orthographe',q:'Les lettres que j’ai ___ sont ici.',a:['écrit','écrites','écrite'],correct:1,why:'Avec avoir, le COD placé avant le verbe entraîne l’accord : lettres écrites.'},
     {type:'Orthographe',q:'Il a ___ ses clés.',a:['perdu','perdue','perdus'],correct:0,why:'Avec avoir, le COD est après le verbe : pas d’accord ici.'},
     {type:'Orthographe',q:'Paul et Léa sont ___ ensemble.',a:['venu','venus','venues'],correct:1,why:'Avec être, accord au masculin pluriel pour Paul et Léa.'},
-    {type:'Orthographe',q:'Les chansons que nous avons ___ étaient belles.',a:['chanté','chantées','chantés'],correct:1,why:'Le COD « chansons » est placé avant : chantées.'}
+    {type:'Orthographe',q:'Les chansons que nous avons ___ étaient belles.',a:['chanté','chantées','chantés'],correct:1,why:'Le COD « chansons » est placé avant : chantées.'},
+    {type:"Orthographe",q:"Les lettres que j’ai ___ sont sur la table.",a:["écrit","écrites","écrite"],correct:1,why:"Le COD « que », qui reprend « les lettres », est placé avant le verbe : le participe passé avec avoir s’accorde au féminin pluriel."}
   ]},
   {id:'sujet-verbe',title:'Accorder le verbe avec son sujet',unit:8,subtitle:'Même quand le sujet est éloigné',icon:'🔗',questions:[
     {type:'Grammaire',q:'Le groupe de musiciens ___ sur scène.',a:['arrivent','arrive','arrives'],correct:1,why:'Le noyau du sujet est « groupe », singulier : arrive.'},
     {type:'Grammaire',q:'Les enfants de ma voisine ___ ici.',a:['joue','jouent','joues'],correct:1,why:'Le noyau du sujet est « enfants », pluriel : jouent.'},
     {type:'Grammaire',q:'Ni Paul ni Léa ne ___ en retard.',a:['sont','est','être'],correct:0,why:'Avec ni… ni… et deux sujets coordonnés, le pluriel est naturel ici.'},
     {type:'Grammaire',q:'Une foule de visiteurs ___ le musée.',a:['découvrent','découvre','découvres'],correct:1,why:'Le sujet grammatical est « une foule », singulier.'},
-    {type:'Grammaire',q:'Toi et moi ___ prêts.',a:['sommes','êtes','sont'],correct:0,why:'« Toi et moi » correspond à nous : nous sommes.'}
+    {type:'Grammaire',q:'Toi et moi ___ prêts.',a:['sommes','êtes','sont'],correct:0,why:'« Toi et moi » correspond à nous : nous sommes.'},
+    {type:"Grammaire",q:"Dans « Une rangée de maisons borde la rue », quel est le sujet du verbe « borde » ?",a:["Une rangée de maisons","maisons","la rue"],correct:0,why:"Le noyau du sujet est « rangée », singulier : le verbe s’écrit « borde »."}
   ]},
   {id:'cod-coi',title:'COD et COI',unit:8,subtitle:'Identifier les compléments du verbe',icon:'🧩',questions:[
     {type:'Grammaire',q:'Dans « Lina regarde le ciel », quel est le COD ?',a:['Lina','regarde','le ciel'],correct:2,why:'Lina regarde quoi ? Le ciel : COD.'},
     {type:'Grammaire',q:'Dans « Il parle à sa sœur », quel est le COI ?',a:['Il','parle','à sa sœur'],correct:2,why:'Il parle à qui ? À sa sœur : COI.'},
     {type:'Grammaire',q:'Dans « Nous écrivons une carte », le complément répond à…',a:['écrivons quoi ?','écrivons où ?','qui écrit ?'],correct:0,why:'Une carte répond à « écrivons quoi ? » : COD.'},
     {type:'Grammaire',q:'Dans « Elle pense à ses vacances », le groupe souligné serait…',a:['un COD','un COI','un sujet'],correct:1,why:'Penser à quelque chose : le complément est introduit par une préposition.'},
-    {type:'Grammaire',q:'Dans « Tom téléphone à son ami », le COI est…',a:['Tom','téléphone','à son ami'],correct:2,why:'Téléphone à qui ? À son ami : COI.'}
+    {type:'Grammaire',q:'Dans « Tom téléphone à son ami », le COI est…',a:['Tom','téléphone','à son ami'],correct:2,why:'Téléphone à qui ? À son ami : COI.'},
+    {type:"Grammaire",q:"Dans « Nora téléphone à son amie », quel est le COI ?",a:["Nora","téléphone","à son amie"],correct:2,why:"On téléphone à qui ? « À son amie » est introduit par une préposition : c’est un COI."}
   ]},
   {id:'pronoms',title:'Les pronoms',unit:9,subtitle:'Éviter les répétitions et reprendre un nom',icon:'🪄',questions:[
     {type:'Grammaire',q:'« Léa chante. ___ est contente. »',a:['Il','Elle','Ils'],correct:1,why:'Elle reprend le nom féminin singulier Léa.'},
     {type:'Grammaire',q:'Dans « Je le regarde », « le » est…',a:['un pronom','un adjectif','un verbe'],correct:0,why:'« Le » remplace un nom : c’est un pronom personnel.'},
     {type:'Grammaire',q:'« Les fleurs ? Je ___ arrose. »',a:['les','leur','lui'],correct:0,why:'« Les » reprend le COD pluriel « les fleurs ».'},
     {type:'Grammaire',q:'Quel pronom remplace « à mes parents » ?',a:['les','leur','eux-mêmes'],correct:1,why:'Le COI pluriel « à mes parents » peut être repris par leur.'},
-    {type:'Grammaire',q:'Dans « Nous partons », le pronom sujet est…',a:['partons','nous','aucun'],correct:1,why:'« Nous » est le pronom personnel sujet.'}
+    {type:'Grammaire',q:'Dans « Nous partons », le pronom sujet est…',a:['partons','nous','aucun'],correct:1,why:'« Nous » est le pronom personnel sujet.'},
+    {type:"Grammaire",q:"Remplace « les fleurs » : « Je ___ regarde. »",a:["leur","les","lui"],correct:1,why:"« Les » reprend un groupe nominal féminin pluriel COD : je les regarde."}
   ]},
   {id:'adverbes',title:'Les adverbes',unit:9,subtitle:'Préciser comment, quand ou à quel degré',icon:'💬',questions:[
     {type:'Grammaire',q:'Dans « Elle parle doucement », l’adverbe est…',a:['elle','parle','doucement'],correct:2,why:'Doucement précise la manière de parler.'},
     {type:'Grammaire',q:'Quel mot est un adverbe de temps ?',a:['demain','maison','rapide'],correct:0,why:'Demain indique le moment : adverbe de temps.'},
     {type:'Grammaire',q:'Dans « Il est très grand », « très » précise…',a:['le nom','l’adjectif','le sujet'],correct:1,why:'Très modifie l’adjectif grand.'},
     {type:'Grammaire',q:'Quel adverbe indique le lieu ?',a:['souvent','ici','beaucoup'],correct:1,why:'Ici indique un lieu.'},
-    {type:'Grammaire',q:'« Elle court rapidement » : rapidement indique…',a:['la manière','la quantité','la négation'],correct:0,why:'Rapidement indique comment elle court.'}
+    {type:'Grammaire',q:'« Elle court rapidement » : rapidement indique…',a:['la manière','la quantité','la négation'],correct:0,why:'Rapidement indique comment elle court.'},
+    {type:"Grammaire",q:"Dans « Elle répond particulièrement bien », quel mot est un adverbe ?",a:["répond","particulièrement","bien"],correct:1,why:"« Particulièrement » modifie l’adverbe « bien » : il précise le degré."}
   ]},
   {id:'complements',title:'Les compléments circonstanciels',unit:10,subtitle:'Lieu, temps, manière et cause',icon:'🧭',questions:[
     {type:'Grammaire',q:'Dans « Demain, nous partirons », « demain » indique…',a:['le lieu','le temps','la manière'],correct:1,why:'Demain est un complément circonstanciel de temps.'},
     {type:'Grammaire',q:'Dans « Il joue dans le jardin », le groupe indique…',a:['le lieu','la cause','le temps'],correct:0,why:'Dans le jardin indique le lieu.'},
     {type:'Grammaire',q:'Dans « Elle répond avec calme », le groupe indique…',a:['la manière','le lieu','le temps'],correct:0,why:'Avec calme indique la manière.'},
     {type:'Grammaire',q:'Quel groupe indique la cause ?',a:['à cause du vent','dans la rue','chaque matin'],correct:0,why:'À cause du vent exprime la cause.'},
-    {type:'Grammaire',q:'Un complément circonstanciel est souvent…',a:['déplaçable','toujours sujet','un verbe'],correct:0,why:'Il peut souvent être déplacé ou supprimé sans détruire la phrase.'}
+    {type:'Grammaire',q:'Un complément circonstanciel est souvent…',a:['déplaçable','toujours sujet','un verbe'],correct:0,why:'Il peut souvent être déplacé ou supprimé sans détruire la phrase.'},
+    {type:"Grammaire",q:"Dans « À cause du brouillard, le train ralentit », quel complément exprime la cause ?",a:["À cause du brouillard","le train","ralentit"],correct:0,why:"« À cause du brouillard » explique pourquoi le train ralentit : c’est un complément circonstanciel de cause."}
   ]},
   {id:'discours-direct',title:'Discours direct et indirect',unit:11,subtitle:'Rapporter les paroles avec justesse',icon:'🗣️',questions:[
     {type:'Grammaire',q:'Quel signe encadre souvent les paroles au discours direct ?',a:['Les guillemets','Les parenthèses','Les crochets'],correct:0,why:'Les guillemets encadrent les paroles rapportées directement.'},
     {type:'Grammaire',q:'« Il dit : “Je viens.” » est au discours…',a:['indirect','direct','indirect libre'],correct:1,why:'Les paroles sont reproduites telles quelles.'},
     {type:'Grammaire',q:'Au discours indirect, les paroles sont intégrées à…',a:['une proposition','un titre','une liste'],correct:0,why:'Elles deviennent une proposition dépendant du verbe introducteur.'},
     {type:'Grammaire',q:'« Elle annonce qu’elle part. » est au discours…',a:['direct','indirect','interrogatif'],correct:1,why:'La parole est rapportée dans une proposition introduite par que.'},
-    {type:'Grammaire',q:'Quel verbe peut introduire des paroles ?',a:['déclarer','bleu','rapidement'],correct:0,why:'Déclarer est un verbe de parole.'}
+    {type:'Grammaire',q:'Quel verbe peut introduire des paroles ?',a:['déclarer','bleu','rapidement'],correct:0,why:'Déclarer est un verbe de parole.'},
+    {type:"Grammaire",q:"Mila dit : « Je viendrai demain. » Au discours indirect, on écrit : Mila dit qu’elle ___ le lendemain.",a:["viendra","venait","est venue"],correct:0,why:"Le verbe introducteur est au présent : le futur est conservé, et « demain » devient « le lendemain »."}
   ]},
   {id:'voix-active-passive',title:'Voix active et voix passive',unit:11,subtitle:'Observer le rôle du sujet',icon:'🔄',questions:[
     {type:'Grammaire',q:'Dans « Le chat poursuit la souris », le sujet fait…',a:['l’action','subit l’action','une description'],correct:0,why:'À la voix active, le sujet accomplit l’action.'},
     {type:'Grammaire',q:'« La souris est poursuivie par le chat » est à la voix…',a:['active','passive','impérative'],correct:1,why:'Le sujet subit l’action : voix passive.'},
     {type:'Grammaire',q:'La voix passive se forme avec être et…',a:['un participe passé','un infinitif','un adverbe'],correct:0,why:'La forme passive associe être au participe passé.'},
     {type:'Grammaire',q:'Dans « Le repas est préparé par Lina », le complément introduit par par est…',a:['complément d’agent','COD','sujet'],correct:0,why:'Il désigne qui réalise l’action à la voix passive.'},
-    {type:'Grammaire',q:'Quelle phrase est à la voix active ?',a:['Le livre est lu par Tom.','Tom lit le livre.','Le livre sera lu.'],correct:1,why:'Tom réalise l’action : voix active.'}
+    {type:'Grammaire',q:'Quelle phrase est à la voix active ?',a:['Le livre est lu par Tom.','Tom lit le livre.','Le livre sera lu.'],correct:1,why:'Tom réalise l’action : voix active.'},
+    {type:"Grammaire",q:"Mets à la voix passive : « Le vent emporte les feuilles. »",a:["Les feuilles sont emportées par le vent.","Les feuilles emportent le vent.","Le vent est emporté par les feuilles."],correct:0,why:"À la voix passive, le COD devient sujet et le verbe se construit avec être + participe passé."}
   ]},
   {id:'relatives',title:'Les propositions relatives',unit:12,subtitle:'Qui, que, dont et où',icon:'🧷',questions:[
     {type:'Grammaire',q:'Dans « Le livre que je lis », le mot que est…',a:['un pronom relatif','un déterminant','un adverbe'],correct:0,why:'Que introduit une proposition relative.'},
     {type:'Grammaire',q:'Quel pronom relatif peut remplacer un complément introduit par de ?',a:['dont','où','qui'],correct:0,why:'Dont reprend un complément construit avec de.'},
     {type:'Grammaire',q:'« La ville où je vis » : où reprend…',a:['un lieu','une personne','une cause'],correct:0,why:'Où peut reprendre un complément de lieu.'},
     {type:'Grammaire',q:'Dans « Le garçon qui court », qui est…',a:['sujet du verbe court','COD de court','adjectif'],correct:0,why:'Qui est sujet du verbe de la relative.'},
-    {type:'Grammaire',q:'Une proposition relative complète généralement…',a:['un nom','un adverbe','une préposition'],correct:0,why:'Elle apporte une précision sur son antécédent nominal.'}
+    {type:'Grammaire',q:'Une proposition relative complète généralement…',a:['un nom','un adverbe','une préposition'],correct:0,why:'Elle apporte une précision sur son antécédent nominal.'},
+    {type:"Grammaire",q:"Complète : « Le village ___ je suis né est au bord du fleuve. »",a:["qui","où","que"],correct:1,why:"« Où » reprend un lieu : le village où je suis né."}
   ]},
   {id:'homophones-avances',title:'Les homophones avancés',unit:13,subtitle:'Quelque, quel que, quoique et quoi que',icon:'🔤',questions:[
     {type:'Orthographe',q:'___ tu fasses, préviens-moi.',a:['Quoi que','Quoique','Quoiqu’'],correct:0,why:'Quoi que signifie « quelle que soit la chose que ».'},
     {type:'Orthographe',q:'___ fatigué, il continue.',a:['Quoi que','Quoique','Quel que'],correct:1,why:'Quoique signifie bien que.'},
     {type:'Orthographe',q:'___ soit ton choix, réfléchis.',a:['Quel que','Quelque','Quoique'],correct:0,why:'Quel que s’accorde avec le nom ou attribut qui suit.'},
     {type:'Orthographe',q:'Il reste ___ minutes.',a:['quelques','quel que','quoique'],correct:0,why:'Quelques est un déterminant indéfini.'},
-    {type:'Orthographe',q:'___ soit la difficulté, persévère.',a:['Quelle que','Quelque','Quoique'],correct:0,why:'Quelle que s’accorde avec difficulté, féminin singulier.'}
+    {type:'Orthographe',q:'___ soit la difficulté, persévère.',a:['Quelle que','Quelque','Quoique'],correct:0,why:'Quelle que s’accorde avec difficulté, féminin singulier.'},
+    {type:"Orthographe",q:"Complète : « ___ soient tes raisons, explique-les calmement. »",a:["Quels que","Quelque","Quoique"],correct:0,why:"« Quels que » s’accorde avec le nom « raisons » et s’écrit en deux mots."}
   ]},
   {id:'concordance-temps',title:'La concordance des temps',unit:14,subtitle:'Faire correspondre les temps dans la phrase',icon:'⏱️',questions:[
     {type:'Conjugaison',q:'Il disait qu’il ___ plus tard.',a:['viendra','viendrait','vient'],correct:1,why:'Après un verbe introducteur au passé, le futur devient souvent conditionnel.'},
     {type:'Conjugaison',q:'Elle pense qu’il ___ demain.',a:['viendra','viendrait','venait'],correct:0,why:'Le présent peut introduire un futur dans le discours indirect.'},
     {type:'Conjugaison',q:'Il avait terminé quand nous ___ .',a:['arrivons','sommes arrivés','arriverons'],correct:1,why:'Le passé composé situe l’arrivée après une action déjà terminée.'},
     {type:'Conjugaison',q:'Je savais qu’elle ___ raison.',a:['a','avait','aura'],correct:1,why:'Le verbe au passé entraîne ici l’imparfait dans la subordonnée.'},
-    {type:'Conjugaison',q:'Quand tu auras fini, nous ___ .',a:['partirons','partions','partirions'],correct:0,why:'Le futur antérieur peut être suivi du futur simple.'}
+    {type:'Conjugaison',q:'Quand tu auras fini, nous ___ .',a:['partirons','partions','partirions'],correct:0,why:'Le futur antérieur peut être suivi du futur simple.'},
+    {type:"Conjugaison",q:"Il pensait que nous ___ déjà partis.",a:["sommes","étions","serons"],correct:1,why:"Avec un verbe introducteur au passé (« pensait »), l’antériorité est exprimée ici par le plus-que-parfait : « étions déjà partis »."}
   ]},
   {id:'subordonnees',title:'Les propositions subordonnées',unit:15,subtitle:'Relier les idées avec précision',icon:'🧠',questions:[
     {type:'Grammaire',q:'Une proposition subordonnée dépend…',a:['d’une autre proposition','d’un adjectif seul','d’un titre'],correct:0,why:'Elle dépend d’une proposition principale.'},
     {type:'Grammaire',q:'Quel mot introduit souvent une subordonnée complétive ?',a:['que','mais','donc'],correct:0,why:'La conjonction que introduit souvent une complétive.'},
     {type:'Grammaire',q:'Dans « Je pense que tu as raison », la subordonnée commence par…',a:['je','pense','que'],correct:2,why:'La proposition complétive est introduite par que.'},
     {type:'Grammaire',q:'« Parce qu’il pleut » exprime généralement…',a:['la cause','le but','la comparaison'],correct:0,why:'Parce que introduit une cause.'},
-    {type:'Grammaire',q:'Une proposition subordonnée circonstancielle peut exprimer…',a:['le temps','uniquement un nom','une terminaison'],correct:0,why:'Elle peut exprimer le temps, la cause, le but, la condition, etc.'}
+    {type:'Grammaire',q:'Une proposition subordonnée circonstancielle peut exprimer…',a:['le temps','uniquement un nom','une terminaison'],correct:0,why:'Elle peut exprimer le temps, la cause, le but, la condition, etc.'},
+    {type:"Grammaire",q:"Dans « Je resterai ici parce qu’il pleut », quelle est la nature de « parce qu’il pleut » ?",a:["Proposition subordonnée circonstancielle de cause","Proposition principale","Proposition relative"],correct:0,why:"La proposition introduite par « parce que » donne la cause : c’est une subordonnée circonstancielle."}
   ]}
   ,
   {id:'accords-participe',title:'Les accords du participe passé',unit:16,subtitle:'Accorder avec être, avoir et le COD placé avant',icon:'🧩',questions:[
@@ -226,42 +256,48 @@ const lessons = [
     {type:'Orthographe',q:'« Elles se sont ___ très tôt. »',a:['levé','levées','lever'],correct:1,why:'Dans cet emploi pronominal, le participe passé s’accorde avec le sujet féminin pluriel.'},
     {type:'Grammaire',q:'Dans « Les romans que nous avons lus », le COD est placé…',a:['après le participe passé','avant le participe passé','il n’y a pas de COD'],correct:1,why:'Le pronom relatif « que » reprend « les romans » et se trouve avant « avons lus ».'},
     {type:'Orthographe',q:'Quelle forme complète correctement la phrase : « Les décisions qu’ils ont ___ » ?',a:['pris','prises','prise'],correct:1,why:'« Que » reprend « les décisions », féminin pluriel, COD placé avant le participe passé.'},
-    {type:'Grammaire',q:'Dans « Elles se sont lavé les mains », pourquoi « lavé » reste-t-il invariable ?',a:['Parce que le COD « les mains » est placé après','Parce que le sujet est féminin','Parce que le verbe est au présent'],correct:0,why:'Le COD « les mains » est placé après le participe passé : il ne provoque pas l’accord.'}
+    {type:'Grammaire',q:'Dans « Elles se sont lavé les mains », pourquoi « lavé » reste-t-il invariable ?',a:['Parce que le COD « les mains » est placé après','Parce que le sujet est féminin','Parce que le verbe est au présent'],correct:0,why:'Le COD « les mains » est placé après le participe passé : il ne provoque pas l’accord.'},
+    {type:"Orthographe",q:"Les décisions qu’elles ont ___ étaient difficiles.",a:["pris","prises","prise"],correct:1,why:"Le COD « que », qui reprend « décisions », est placé avant : « prises » s’accorde au féminin pluriel."}
   ]},
   {id:'subjonctif-nuances',title:'Le subjonctif et ses nuances',unit:16,subtitle:'Distinguer certitude, souhait, doute et nécessité',icon:'🎭',questions:[
     {type:'Conjugaison',q:'Il faut que tu ___ ton travail avant ce soir.',a:['finis','finisses','finiras'],correct:1,why:'« Il faut que » exprime une nécessité et appelle le subjonctif : que tu finisses.'},
     {type:'Conjugaison',q:'Je suis certain qu’elle ___ la réponse.',a:['connaisse','connaît','connaîtrait'],correct:1,why:'La certitude est exprimée à l’indicatif : elle connaît.'},
     {type:'Conjugaison',q:'Bien qu’il ___ tard, nous continuons.',a:['est','soit','sera'],correct:1,why:'« Bien que » introduit une concession et se construit avec le subjonctif.'},
     {type:'Grammaire',q:'Quelle phrase exprime une éventualité plutôt qu’un fait certain ?',a:['Je sais qu’il vient.','Il est possible qu’il vienne.','Je constate qu’il vient.'],correct:1,why:'« Il est possible que » marque une possibilité et appelle le subjonctif.'},
-    {type:'Conjugaison',q:'« Pour que nous ___ à l’heure, partons maintenant. »',a:['arrivons','arriverons','arrivions'],correct:2,why:'« Pour que » exprime le but et demande le subjonctif : que nous arrivions.'}
+    {type:'Conjugaison',q:'« Pour que nous ___ à l’heure, partons maintenant. »',a:['arrivons','arriverons','arrivions'],correct:2,why:'« Pour que » exprime le but et demande le subjonctif : que nous arrivions.'},
+    {type:"Conjugaison",q:"Il est certain qu’elle ___ la vérité.",a:["dise","dit","dira"],correct:1,why:"Après « il est certain que » dans une phrase affirmative, on emploie normalement l’indicatif : « elle dit »."}
   ]},
   {id:'hypotheses-complexes',title:'Les hypothèses et le conditionnel',unit:17,subtitle:'Construire des phrases avec si sans mélanger les temps',icon:'🔀',questions:[
     {type:'Conjugaison',q:'Si tu avais mieux relu, tu ___ cette erreur.',a:['éviteras','aurais évité','évites'],correct:1,why:'Pour une hypothèse passée non réalisée : si + plus-que-parfait, puis conditionnel passé.'},
     {type:'Conjugaison',q:'Si j’avais davantage de temps, je ___ un instrument.',a:['apprendrais','aurai appris','apprenais'],correct:0,why:'Si + imparfait exprime une hypothèse ; la conséquence se met au conditionnel présent.'},
     {type:'Grammaire',q:'Quelle construction est correcte ?',a:['Si j’aurais su, je serais venu.','Si j’avais su, je serais venu.','Si j’ai su, je serais venu.'],correct:1,why:'Dans une proposition introduite par « si » exprimant l’hypothèse, on n’emploie pas le conditionnel après « si ».'},
     {type:'Conjugaison',q:'Si demain il faisait beau, nous ___ la randonnée.',a:['ferons','ferions','faisions'],correct:1,why:'L’imparfait après « si » entraîne ici le conditionnel présent dans la conséquence.'},
-    {type:'Grammaire',q:'Dans « Si elle avait appelé, nous aurions répondu », la situation est…',a:['une certitude actuelle','une hypothèse passée non réalisée','un ordre'],correct:1,why:'Le plus-que-parfait et le conditionnel passé présentent une possibilité qui ne s’est pas réalisée.'}
+    {type:'Grammaire',q:'Dans « Si elle avait appelé, nous aurions répondu », la situation est…',a:['une certitude actuelle','une hypothèse passée non réalisée','un ordre'],correct:1,why:'Le plus-que-parfait et le conditionnel passé présentent une possibilité qui ne s’est pas réalisée.'},
+    {type:"Conjugaison",q:"Si tu avais suivi le plan, tu ___ moins de temps.",a:["perdras","aurais perdu","perds"],correct:1,why:"Hypothèse irréelle dans le passé : si + plus-que-parfait, puis conditionnel passé."}
   ]},
   {id:'gerondif-participes',title:'Gérondif et participes',unit:17,subtitle:'Ne plus confondre formes verbales et fonctions',icon:'🪶',questions:[
     {type:'Grammaire',q:'Dans « En traversant la rue, elle regardait les voitures », « en traversant » est…',a:['un gérondif','un participe passé','un infinitif'],correct:0,why:'Le gérondif se forme avec « en » suivi du participe présent.'},
     {type:'Orthographe',q:'Quelle phrase est correctement construite ?',a:['En arrivant, la pluie a commencé.','En arrivant, nous avons entendu la pluie.','En arrivant, le bus était en retard.'],correct:1,why:'Le sujet implicite du gérondif doit correspondre au sujet de la proposition principale : nous arrivions et nous avons entendu.'},
     {type:'Grammaire',q:'Dans « Les enfants, souriant, avançaient », « souriant » est…',a:['un participe présent','un participe passé','un adjectif possessif'],correct:0,why:'« Souriant » est une forme verbale au participe présent, employée ici comme expansion.'},
     {type:'Orthographe',q:'Complète : « ___ ses notes, elle a retrouvé la date. »',a:['Relisant','Relu','Relire'],correct:0,why:'« Relisant » est le participe présent qui introduit une circonstance.'},
-    {type:'Grammaire',q:'Quelle différence caractérise généralement le gérondif ?',a:['Il est précédé de « en »','Il s’accorde toujours avec le nom','Il est toujours conjugué au futur'],correct:0,why:'Le gérondif est formé de « en » + participe présent.'}
+    {type:'Grammaire',q:'Quelle différence caractérise généralement le gérondif ?',a:['Il est précédé de « en »','Il s’accorde toujours avec le nom','Il est toujours conjugué au futur'],correct:0,why:'Le gérondif est formé de « en » + participe présent.'},
+    {type:"Grammaire",q:"Dans « En traversant la rue, il regardait son téléphone », quel groupe est au gérondif ?",a:["En traversant","la rue","regardait"],correct:0,why:"Le gérondif se forme avec « en » suivi du participe présent : « en traversant »."}
   ]},
   {id:'syntaxe-ponctuation',title:'Syntaxe et ponctuation avancées',unit:18,subtitle:'Organiser des phrases longues et lever les ambiguïtés',icon:'🖋️',questions:[
     {type:'Grammaire',q:'Dans « Les élèves, qui avaient terminé, sortirent », les virgules encadrent…',a:['une relative explicative','une relative déterminative','un complément d’objet'],correct:0,why:'La relative entre virgules ajoute une précision sans servir à identifier les élèves.'},
     {type:'Grammaire',q:'Quelle phrase évite l’ambiguïté ?',a:['J’ai parlé au professeur de français qui était absent.','J’ai parlé au professeur qui était absent de français.','J’ai parlé au professeur, de français qui était absent.'],correct:0,why:'La relative placée juste après « professeur » indique clairement qui était absent.'},
     {type:'Orthographe',q:'Quel signe convient pour introduire une explication annoncée ?',a:['Deux-points','Apostrophe','Trait d’union'],correct:0,why:'Les deux-points annoncent souvent une explication, une liste ou une citation.'},
     {type:'Grammaire',q:'Dans « Malgré la pluie, le match a continué », « malgré la pluie » exprime…',a:['une concession','une conséquence','un but'],correct:0,why:'« Malgré » introduit un obstacle qui n’empêche pas la réalisation de l’action.'},
-    {type:'Grammaire',q:'Quelle phrase contient une proposition subordonnée circonstancielle de conséquence ?',a:['Il parle si bas que personne ne l’entend.','Il parle parce qu’il est invité.','Il parle quand la cloche sonne.'],correct:0,why:'« Si… que » exprime ici le résultat : personne ne l’entend.'}
+    {type:'Grammaire',q:'Quelle phrase contient une proposition subordonnée circonstancielle de conséquence ?',a:['Il parle si bas que personne ne l’entend.','Il parle parce qu’il est invité.','Il parle quand la cloche sonne.'],correct:0,why:'« Si… que » exprime ici le résultat : personne ne l’entend.'},
+    {type:"Grammaire",q:"Quelle ponctuation rend la phrase la plus claire ?",a:["Pour réussir, relis la consigne, puis vérifie ta réponse.","Pour réussir relis, la consigne puis, vérifie ta réponse.","Pour, réussir relis la consigne puis vérifie, ta réponse."],correct:0,why:"La virgule détache le complément placé en tête de phrase et sépare les deux actions."}
   ]},
   {id:'synthese-experte',title:'Le laboratoire de la langue',unit:18,subtitle:'Mobiliser plusieurs règles dans des phrases complexes',icon:'🏆',questions:[
     {type:'Orthographe',q:'Choisis la phrase entièrement correcte :',a:['Les consignes que la professeure a données étaient précises.','Les consignes que la professeure a donné étaient précises.','Les consignes que la professeure à données étaient précises.'],correct:0,why:'« Que » reprend « les consignes », COD féminin pluriel placé avant : « données ». « A » est le verbe avoir.'},
     {type:'Conjugaison',q:'Je doute qu’ils ___ terminer avant midi.',a:['peuvent','pourront','puissent'],correct:2,why:'« Douter que » appelle le subjonctif : qu’ils puissent.'},
     {type:'Grammaire',q:'Dans « Quoiqu’il soit pressé, il prend le temps de vérifier », « quoiqu’ » signifie…',a:['bien que','quelle que soit la chose que','parce que'],correct:0,why:'« Quoique » en un seul mot signifie « bien que » et introduit une concession.'},
     {type:'Conjugaison',q:'Si nous avions réservé plus tôt, nous ___ de meilleures places.',a:['aurions obtenu','obtiendrons','obtenions'],correct:0,why:'L’hypothèse passée se construit avec si + plus-que-parfait et conditionnel passé.'},
-    {type:'Grammaire',q:'Dans « Le dossier ayant été vérifié, nous pouvons l’envoyer », le groupe initial exprime surtout…',a:['une circonstance préalable','un ordre direct','une interrogation'],correct:0,why:'Le participe passé composé indique une action achevée avant celle de la principale.'}
+    {type:'Grammaire',q:'Dans « Le dossier ayant été vérifié, nous pouvons l’envoyer », le groupe initial exprime surtout…',a:['une circonstance préalable','un ordre direct','une interrogation'],correct:0,why:'Le participe passé composé indique une action achevée avant celle de la principale.'},
+    {type:"Grammaire",q:"Quelle phrase est correctement construite ?",a:["Bien qu’il soit tard, elle poursuit le travail qu’elle avait commencé.","Bien qu’il est tard, elle poursuit le travail qu’elle avait commencé.","Bien qu’il soit tard, elle poursuit le travail qu’elle a commencer."],correct:0,why:"« Bien que » appelle le subjonctif (« soit ») et « avait commencé » est correctement formé au plus-que-parfait."}
   ]}
 
 
