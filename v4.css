@@ -205,3 +205,26 @@
 .daily-reminder-card p{margin:6px 0 11px;font-size:12px;color:#718096;line-height:1.45}
 .daily-reminder-card button{border:0;border-radius:12px;padding:11px 14px;background:#2768d7;color:#fff;font:inherit;font-size:12px;font-weight:800}
 #daily-reminder-status{display:block;margin-top:8px;color:#6b7d94;font-size:11px;line-height:1.4}
+
+/* Pluméo V6 — éditeur d’accessoires indépendant par mascotte */
+#screen-boutique .mascot-overlays{pointer-events:none}
+#screen-boutique .mascot-overlays [data-item]{pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#screen-boutique .mascot-overlays [data-item]:active{cursor:grabbing}
+#screen-boutique .mascot-overlays [data-item].selected{outline:2px dashed #347bd5;outline-offset:5px;border-radius:10px}
+.mascot-editor{display:grid;grid-template-columns:1fr auto;gap:7px 10px;align-items:center;width:100%;max-width:330px;padding:12px;border:1px solid #dfe9f6;border-radius:15px;background:#fff}
+.mascot-editor strong,.mascot-editor small{grid-column:1/-1}
+.mascot-editor label{font-size:12px;font-weight:800;color:#526984}
+.mascot-editor input{width:100%;accent-color:#347bd5}
+.mascot-editor span{font-size:11px;font-weight:900;color:#347bd5}
+.mascot-editor button{grid-column:1/-1;border:0;border-radius:10px;padding:8px;background:#edf4ff;color:#2768d7;font-weight:800}
+.mascot-editor small{font-size:10px;color:#7a8da8}
+.mascot-editor.disabled{opacity:.55}
+.mascot-name-settings{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:-12px 0 20px}
+.mascot-name-settings label{font-size:10px;font-weight:800;color:#6b7d94}
+.mascot-name-settings input{display:block;width:100%;margin-top:5px;min-width:0;border:1px solid #e0e9f4;border-radius:10px;padding:9px;font:inherit;font-size:12px}
+.equipped-chip{border:1px solid #d8e6f7;border-radius:15px;background:#fff;color:#48627f;padding:5px 8px;font-size:10px}
+.equipped-chip.selected{background:#eaf2ff;border-color:#347bd5;color:#2768d7}
+#screen-boutique .mascot-stage{touch-action:pan-y}
+body{touch-action:manipulation}
+
+.mascot-settings-shortcut button{border:0;border-radius:12px;padding:10px 14px;background:#2768d7;color:#fff;font-size:12px;font-weight:800}
