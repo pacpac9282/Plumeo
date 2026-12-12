@@ -225,4 +225,6 @@
 .equipped-chip{border:1px solid #d8e6f7;border-radius:15px;background:#fff;color:#48627f;padding:5px 8px;font-size:10px}
 .equipped-chip.selected{background:#eaf2ff;border-color:#347bd5;color:#2768d7}
 #screen-boutique .mascot-stage{touch-action:pan-y}
-body{touch-action:pan-x pan-y}
+body{touch-action:manipulation}
+
+.mascot-settings-shortcut button{border:0;border-radius:12px;padding:10px 14px;background:#2768d7;color:#fff;font-size:12px;font-weight:800}
