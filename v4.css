@@ -155,3 +155,31 @@
   #screen-accueil .v51-continue{min-height:96px;padding:17px 15px}
   #screen-accueil .v51-continue strong{font-size:18px}
 }
+
+/* V5.3 — ajustements légers, sans modifier le cadrage des mascottes */
+#screen-accueil .v51-continue{
+  min-height:88px;
+  padding:15px 16px;
+  gap:12px;
+  border-radius:19px;
+  box-shadow:0 9px 19px rgba(39,104,215,.20);
+}
+#screen-accueil .v51-play{width:44px;height:44px;flex:0 0 44px;border-radius:14px;font-size:18px}
+#screen-accueil .v51-continue strong{font-size:18px;letter-spacing:-.2px}
+#screen-accueil .v51-continue small{font-size:11px}
+#screen-accueil .v51-continue>b{font-size:25px}
+#xp-shop-button{
+  min-height:34px;
+  height:34px;
+  padding:7px 11px!important;
+  border:1px solid #e8edf5!important;
+  border-radius:20px!important;
+  background:#f3f6fb!important;
+  font-size:12px!important;
+  line-height:1!important;
+  display:flex;
+  align-items:center;
+  gap:5px;
+}
+#xp-shop-button strong{font-size:12px!important}
+#xp-shop-button span{font-size:14px!important}
