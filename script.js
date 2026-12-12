@@ -144,3 +144,7 @@ function bindEvents(){
 }
 $('#daily-tip').textContent=tips[new Date().getDate()%tips.length];
 bindEvents();renderAll();
+
+
+// API V4 : les achats utilisent le même état en mémoire que les leçons, sans écraser les XP.
+window.plumeoV4SpendXP=function(amount){amount=Math.max(0,Number(amount)||0);if(state.xp<amount)return false;state.xp-=amount;saveState();return true;};
