@@ -260,3 +260,8 @@ body{touch-action:manipulation}
 .world-accordion>.journey-map{margin-top:12px}
 #screen-boutique .mascot-name-settings,#screen-boutique .mascot-caption,#screen-boutique .shop-footnote{display:none!important}
 #mascot-preview .mascot-photo{display:block;max-width:100%;max-height:100%;object-fit:contain}
+
+/* Les accessoires doivent recevoir les gestes tactiles pour pouvoir être déplacés. */
+#screen-boutique .mascot-overlays{pointer-events:none;z-index:2}
+#screen-boutique .mascot-overlays [data-item]{pointer-events:auto;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+#screen-boutique .mascot-overlays [data-item]:active{cursor:grabbing}
