@@ -265,3 +265,13 @@ body{touch-action:manipulation}
 #screen-boutique .mascot-overlays{pointer-events:none;z-index:2}
 #screen-boutique .mascot-overlays [data-item]{pointer-events:auto;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
 #screen-boutique .mascot-overlays [data-item]:active{cursor:grabbing}
+
+/* V6.3 — portraits carrés dans un cadre rond et déplacement libre */
+#screen-boutique .mascot-stage{touch-action:none}
+#screen-boutique .mascot-preview{width:min(78vw,290px);height:auto;aspect-ratio:1/1;flex:0 0 auto;border-radius:50%;overflow:hidden;isolation:isolate;background:#cfc7b8;box-shadow:0 5px 18px rgba(38,49,66,.12)}
+#screen-boutique .mascot-photo{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:50%;clip-path:none;filter:none;pointer-events:none}
+#screen-boutique .mascot-overlays{inset:0;border-radius:50%;overflow:hidden}
+#screen-boutique .mascot-overlays [data-item]{touch-action:none}
+#screen-flammes .flame-preview-frame{width:min(78vw,230px);height:auto;aspect-ratio:1/1;border-radius:50%;background:#cfc7b8}
+#screen-flammes .flame-preview-frame img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;border-radius:50%;clip-path:none}
+.flame-preview-effects.inactive{filter:grayscale(1);opacity:.48;drop-shadow:none}
